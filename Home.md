@@ -33,24 +33,18 @@ blah
  * Logging
  * Version Plan
 
-#  Open Questions
+# Open Questions
  * Where does getting app info belong?
  * Getting beacons?
 
 
-#  More 
+# More 
 
 # Exchange Client
 Used to access the SOLOMO Web Api
 
 ## Application
-Type | Name | Description
---- | --- | ---
-string | ApplicationName |  
-Guid | ApplicationId | 
-Guid | OrganizationId |  
-`IEnumerable<Guid>` | Campaigns |
-`IEnumerable<string>` | Tags |
+
 
 ## Locations
 Type | Name | Description
@@ -97,7 +91,7 @@ string | RedeemedDescription |
 string | Age |
 string | Gender |
 string | PushNotificationText |
-IEnumerable<string> | Tags |
+`IEnumerable<string>` | Tags |
 DateTime | StartDate |
 DateTime | EndDate |
 string | ContentImage |
