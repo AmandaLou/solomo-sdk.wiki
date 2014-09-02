@@ -45,11 +45,11 @@ Used to access the SOLOMO Web Api
 
 ## Application
 * GetApplication
-** Guid ApplicationId
+ * Guid ApplicationId
 
 ## Locations
 * GetLocation
-** Guid LocationId
+ * Guid LocationId
 
 ## Beacons
 Get Beacons
@@ -60,22 +60,22 @@ Get Beacons
 ##Businesses
 
 * getBusinessById
-** Guid businessId
+ * Guid businessId
 
 * getBusinessByLocationTags
-** `IEnumerable<string>` locationTags
+ * `IEnumerable<string>` locationTags
 
 *getBusiness
-** double latitude 
-** double longitude 
-** double searchRadius
+ * double latitude 
+ * double longitude 
+ * double searchRadius
     
 *getBusiness
-** double latitude 
-** double longitude
-** double searchRadius 
-** int startIndex
-** int max
+ * double latitude 
+ * double longitude
+ * double searchRadius 
+ * int startIndex
+ * int max
     
 
 
