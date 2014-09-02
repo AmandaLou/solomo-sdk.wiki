@@ -128,5 +128,13 @@ Get Beacons
  * int startIndex
  * int max
     
+#Content Consumption
+* contentDelivered
+ * Content content 
+ * Guid locationId
 
+* contentViewed
+ * Content content 
+ * Guid locationId
+    
 
