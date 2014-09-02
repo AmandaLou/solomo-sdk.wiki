@@ -13,11 +13,10 @@ blah
 
 ## ExchangeClient
  * [[Application|Home#application]]
- * Get Locations
- * Get Beacons
- * Get Business(es)
- * Get Location(s)
- * Get Content
+ * [[Locations|Home#locations]]
+ * [[Beacons|Home#beacons]]
+ * [[Business(es)|Home#businesses]]
+ * [[Content|Home#content]]
 
  * Check In
  * Content Impression
@@ -45,13 +44,21 @@ blah
 Used to access the SOLOMO Web Api
 
 ## Application
-Get Application Object
+Type | Name | Description
+--- | --- | ---
+string | ApplicationName |  
+Guid | ApplicationId | 
+Guid | OrganizationId |  
+IEnumerable<Guid> | Campaigns |
+IEnumerable<string> | Tags |
 
 ## Locations
 Get Locations
 
 ## Beacons
 Get Beacons
+
+##Content
 
 
 
