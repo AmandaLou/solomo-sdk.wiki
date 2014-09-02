@@ -12,7 +12,7 @@ blah
   * frequency/kind of updated sent to Geo
 
 ## ExchangeClient
- * [[#Application|Get App text]] 
+ * [[Application|Get App text]] 
  * Get Locations
  * Get Beacons
  * Get Business(es)
@@ -44,8 +44,15 @@ blah
 # Exchange Client
 Used to access the SOLOMO Web Api
 
-# Application
+## Application
 Get Application Object
+
+## Locations
+Get Locations
+
+## Beacons
+Get Beacons
+
 
 
 {{{
