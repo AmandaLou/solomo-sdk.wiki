@@ -68,6 +68,45 @@ Get Beacons
 
 ##Content
 
+* getContent
+ * double latitude 
+ * double longitude 
+ * double searchRadius 
+ * int startIndex 
+ * int max 
+    
+
+* getContent
+ * `IEnumerable<string>` tags 
+ * double latitude 
+ * double longitude 
+ * double searchRadius 
+ * int startIndex 
+ * int max 
+    
+* getContent
+ * `IEnumerable<string>` tags 
+
+* getContent
+ * `IEnumerable<string>` tags
+ * int max
+    
+* getContent
+ * `IEnumerable<string>` tags
+ * int startIndex 
+ * int max
+
+* getContent
+ * String tag
+
+* getContent
+ * String tag 
+ * int max
+
+* getContent
+ * String tag
+ * int startIndex 
+ * int max
 
 ##Businesses
 
