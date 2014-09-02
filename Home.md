@@ -51,6 +51,18 @@ Used to access the SOLOMO Web Api
 * GetLocation
  * Guid LocationId
 
+* getLocations
+ * double latitude 
+ * double longitude 
+ * double searchRadius
+    
+* getLocations
+ * double latitude 
+ * double longitude 
+ * double searchRadius
+ * int startIndex 
+ * int max
+
 ## Beacons
 Get Beacons
 
