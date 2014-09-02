@@ -59,18 +59,18 @@ Get Beacons
 
 ##Businesses
 
-* getBusinessById
+* getBusiness
  * Guid businessId
 
-* getBusinessByLocationTags
+* getBusiness
  * `IEnumerable<string>` locationTags
 
-*getBusiness
+* getBusiness
  * double latitude 
  * double longitude 
  * double searchRadius
     
-*getBusiness
+* getBusiness
  * double latitude 
  * double longitude
  * double searchRadius 
