@@ -12,7 +12,7 @@ blah
   * frequency/kind of updated sent to Geo
 
 ## ExchangeClient
- * [[Home:application]]
+ * [[Application|Application]]
  * Get Locations
  * Get Beacons
  * Get Business(es)
@@ -55,6 +55,5 @@ Get Beacons
 
 
 
-{{{
-var a = b;
-}}}
+
+'var a = b;'
