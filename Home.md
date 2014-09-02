@@ -1,7 +1,7 @@
 SOLOMO SDK
 
 # Introduction
-[WikiSyntax#Wiki-style_markup]
+
 blah
 
 
@@ -12,7 +12,7 @@ blah
   * frequency/kind of updated sent to Geo
 
 ## ExchangeClient
- * [[#GetApp|Get App text]] 
+ * [[#Application|Get App text]] 
  * Get Locations
  * Get Beacons
  * Get Business(es)
@@ -41,7 +41,11 @@ blah
 
 #  More 
 
- 
+# Exchange Client
+Used to access the SOLOMO Web Api
+
+# Application
+Get Application Object
 
 
 {{{
