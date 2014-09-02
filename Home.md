@@ -34,7 +34,7 @@ blah
  * Version Plan
 
 #  Open Questions
- * Where does gettting app info belong?
+ * Where does getting app info belong?
  * Getting beacons?
 
 
@@ -72,12 +72,12 @@ int | MicelloRotation |   
 double | Height |    
 double | Width |       
 string |Description |      
-IEnumerable<string> | Address |      
+`IEnumerable<string>` | Address |      
 string | WebSite |     
 string | Phone |     
 string | Fax |
 string | TimeZone |
-IEnumerable<string> | Tags |       
+`IEnumerable<string>` | Tags |       
 double | Distance |
 
 Get Locations
