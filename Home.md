@@ -12,7 +12,7 @@ blah
   * frequency/kind of updated sent to Geo
 
 ## ExchangeClient
- * [[Application|Get App text]] 
+ * [[application|Get App text]] 
  * Get Locations
  * Get Beacons
  * Get Business(es)
