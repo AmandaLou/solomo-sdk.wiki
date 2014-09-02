@@ -65,9 +65,6 @@ string | Name |
 Guid | ContentId |
 Guid | CampaignId | 
 bool | Enabled |
-`IEnumerable<string>` | Tags |
-`IEnumerable<LocationRef>` | LocationRefs |
-double | Distance | 
 string | ContentDescription |
 string | RedeemedDescription |
 string | Age |
