@@ -4,7 +4,7 @@ SOLOMO SDK
 
 
 ## BLEClient
- * [[Ranging Beacons|Home#methods]]
+ * [[Ranging Beacons & Callbacks|Home#methods]]
  * Settings (scanning frequency, etc) **would rather have it in SdkContext**
   * helps Android Battery life
   * frequency/kind of updated sent to Geo  
