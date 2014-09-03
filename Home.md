@@ -2,7 +2,6 @@ SOLOMO SDK
 
 # Introduction
 
-blah
 
 ## BLE Client
  * Ranging Beacons
@@ -18,7 +17,7 @@ blah
  * [[Content|Home#content]]
  * [[Content Impression|Home#content-consumption]]
  * [[Content Click Through|Home#content-consumption]]
- * Check In
+ * [[Check In|Home#check-in]]
 
 * [[Auth0 things|Home#auth0]]
 * [[Map things|Home#micello-maps]]
@@ -164,7 +163,14 @@ Get Beacons
 * contentViewed
  * Content content 
  * Guid locationId
-    
+
+##Check In
+* checkIn
+ * Guid locationId
+ * Guid applicationId
+ * String deviceId
+ * String userId
+   
 ## Auth0
 * Authorize (opens widget, closes with auth0 id)
 * FetchProfile
@@ -172,4 +178,15 @@ Get Beacons
 
 ## Micello Maps
 Can we not?
+or simplest form - if you want more customization you can't use it
+* openView - creates a webview you can imbed
+ * SLMLocation location
+* addItem
+ * id
+ * image
+ * x 
+ * y
+ * annotation text
+* removeItem
+ * String itemId (this was returned from addItem)
 
