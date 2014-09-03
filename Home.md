@@ -35,14 +35,24 @@ blah
  * Where does getting app info belong?
  * Getting beacons?
 
+#SDK Context
+Used for initializing Ble and Exchange clients
+* Guid appId
+* String servicesClientId
+* String servicesClientSecret
+* String auth0_clientId
+* String auth0_tenant
+* String micello_apiKey?
 
 #Ble Client
+Used to control ble scanning
 
 ## Methods
+* bind
 * listenForClosestRegion 
  * `IEnumerable<Region>` regions
-* bind
 * startRanging
+ * `IEnumerable<Beacon>` beacons
 * stopRanging
 
 ## Callbacks 
@@ -94,7 +104,6 @@ Get Beacons
  * int startIndex 
  * int max 
     
-
 * getContent
  * `IEnumerable<string>` tags 
  * double latitude 
