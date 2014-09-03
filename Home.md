@@ -78,7 +78,10 @@ Used to access the SOLOMO Web Api
 
 ## Locations
 * GetLocation
- * Guid LocationId
+ * Guid locationId
+
+* getLocations
+ * Guid applicationId
 
 * getLocations
  * double latitude 
@@ -91,9 +94,6 @@ Used to access the SOLOMO Web Api
  * double searchRadius
  * int startIndex 
  * int max
-
-* **getLocations**
- * Guid applicationId
 
 ## Beacons
 * GetBeacons
