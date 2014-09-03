@@ -20,9 +20,8 @@ blah
  * [[Content Click Through|Home#content-consumption]]
  * Check In
 
-
- * Map things
- * Auth0 things
+ * [[Auth0 things|Home#auth0]]
+ * [[Map things|Home#micello-maps]]
 
 ## Android Specific
  * Rogue Scanning
@@ -127,7 +126,7 @@ Get Beacons
  * int startIndex
  * int max
     
-#Content Consumption
+## Content Consumption
 * contentDelivered
  * Content content 
  * Guid locationId
@@ -136,4 +135,12 @@ Get Beacons
  * Content content 
  * Guid locationId
     
+## Auth0
+* Authorize (opens widget, closes with auth0 id)
+* FetchProfile
+ * String auth0UserId
+
+## Micello Maps
+Can we not?
+
 
