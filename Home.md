@@ -4,7 +4,6 @@ SOLOMO SDK
 
 blah
 
-
 ## BLE Client
  * Ranging Beacons
  * Settings (scanning frequency, etc)
@@ -17,10 +16,10 @@ blah
  * [[Beacons|Home#beacons]]
  * [[Business(es)|Home#businesses]]
  * [[Content|Home#content]]
-
+ * [[Content Impression|Home#Content Consumption]]
+ * [[Content Click Through|Home#Content Consumption]]
  * Check In
- * Content Impression
- * Content Click Through
+
 
  * Map things
  * Auth0 things
