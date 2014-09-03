@@ -131,6 +131,8 @@ Used to access the SOLOMO Web Api
  * String tag
  * int startIndex 
  * int max
+* getContent
+ * UUID locationId
 
 ##Businesses
 * getBusiness
