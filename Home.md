@@ -37,6 +37,7 @@ SOLOMO SDK
 * How will we handle too many beacons?
 * How are we using Geo-fencing? 
 * How many overloaded methods to we want? Still use the searchCriteria one? 
+* In Android we currently don't have any exit events, do we need them? 
 
 #SDK Context
 Used for initializing Ble and Exchange clients
