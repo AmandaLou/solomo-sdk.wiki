@@ -35,9 +35,9 @@ SOLOMO SDK
 * posting beacon updates (can users do that at all, or just a setting in beacon client)
 * Should we expose individual beacon ranging instead of just new regions?
 * How will we handle too many beacons?
-* How are we using Geo-fencing? 
+* How are we using Geo-fencing (not in current backlog) ? 
 * How many overloaded methods to we want? Still use the searchCriteria one? 
-* In Android we currently don't have any exit events, do we need them? 
+* In Android we currently don't have any exit events, do we need them (not in current backlog)? 
 
 #SDK Context
 Used for initializing Ble and Exchange clients
