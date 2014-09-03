@@ -57,6 +57,8 @@ Used to control ble scanning
  * `IEnumerable<BeaconRegion>` beaconRegions
 * stopRanging
 
+**currently in Android: listenForLocations / stopListeningForLocations and listenForClosestRegion / stopListeningForClosestRegion**
+
 ## Callbacks 
 * didStartRanging _remove?_
 * didStopRanging _remove?_
