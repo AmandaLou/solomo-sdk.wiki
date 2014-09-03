@@ -21,7 +21,7 @@ SOLOMO SDK
  * [[Auth0|Home#auth0]]
  * [[Map|Home#micello-maps]]
 
-## Android Specific
+## Background requests
  * Rogue Scanning
  * Health Scanning
 
@@ -33,11 +33,11 @@ SOLOMO SDK
 * Where does getting app info belong?
 * Getting beacons?
 * posting beacon updates (can users do that at all, or just a setting in beacon client)
-* Should we expose individual beacon ranging instead of just new regions?
-* How will we handle too many beacons?
-* How are we using Geo-fencing (not in current backlog) ? 
+* Should we expose individual beacon ranging instead of just new regions? - no
+* How will we handle too many beacons? - problem for later
+* How are we using Geo-fencing (not in current backlog) ? - Android only
 * How many overloaded methods to we want? Still use the searchCriteria one? 
-* In Android we currently don't have any exit events, do we need them (not in current backlog)? 
+* In Android we currently don't have any exit events, do we need them (not in current backlog)? - yes
 
 #SDK Context
 Used for initializing Ble and Exchange clients
@@ -46,8 +46,8 @@ Used for initializing Ble and Exchange clients
 * String servicesClientSecret
 * String auth0_clientId
 * String auth0_tenant
-* _String micello_apiKey?_
-* _Boolean debug?_
+* _String micello_apiKey?_ removed
+* _Boolean debug?_ -for loggin
 **How about serverEnvironment, performRogueScanning and performHealthScanning?** 
 
 
@@ -172,14 +172,14 @@ Used to access the SOLOMO Web Api
  * String deviceId
  * String userId
    
-## Auth0 **?better name?**
+## Auth0 **?better name?** - Not in API, just example in sample app
 * Authorize (opens widget, closes with auth0 id)
 * getProfile 
  * String auth0UserId
 *logout
 **What about getProfileByToken?** 
 
-## Micello Maps
+## Micello Maps - Not in API, just example in sample app
 Can we not?
 or simplest form - if you want more customization you can't use it
 * openView - creates a webview you can imbed
