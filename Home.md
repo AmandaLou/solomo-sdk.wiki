@@ -81,15 +81,12 @@ Used to access the SOLOMO Web Api
 ## Locations
 * GetLocation
  * Guid locationId
-
 * getLocations
  * Guid applicationId
-
 * getLocations
  * double latitude 
  * double longitude 
- * double searchRadius
-    
+ * double searchRadius  
 * getLocations
  * double latitude 
  * double longitude 
@@ -102,25 +99,21 @@ Used to access the SOLOMO Web Api
  * Guid locationId
 
 ##Content
-
 * getContent
  * double latitude 
  * double longitude 
  * double searchRadius 
  * int startIndex 
- * int max 
-    
+ * int max   
 * getContent
  * `IEnumerable<string>` tags 
  * double latitude 
  * double longitude 
  * double searchRadius 
  * int startIndex 
- * int max 
-    
+ * int max  
 * getContent
  * `IEnumerable<string>` tags 
-
 * getContent
  * `IEnumerable<string>` tags
  * int max
@@ -129,32 +122,25 @@ Used to access the SOLOMO Web Api
  * `IEnumerable<string>` tags
  * int startIndex 
  * int max
-
 * getContent
  * String tag
-
 * getContent
  * String tag 
  * int max
-
 * getContent
  * String tag
  * int startIndex 
  * int max
 
 ##Businesses
-
 * getBusiness
  * Guid businessId
-
 * getBusiness
  * `IEnumerable<string>` locationTags
-
 * getBusiness
  * double latitude 
  * double longitude 
- * double searchRadius
-    
+ * double searchRadius  
 * getBusiness
  * double latitude 
  * double longitude
@@ -166,7 +152,6 @@ Used to access the SOLOMO Web Api
 * contentDelivered
  * Content content 
  * Guid locationId
-
 * contentViewed
  * Content content 
  * Guid locationId
