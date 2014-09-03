@@ -31,9 +31,10 @@ SOLOMO SDK
  * Version Plan
 
 # Open Questions
- * Where does getting app info belong?
- * Getting beacons?
- * posting beacon updates (can users do that at all, or just a setting in beacon client)
+* Where does getting app info belong?
+* Getting beacons?
+* posting beacon updates (can users do that at all, or just a setting in beacon client)
+* Should we expose individual beacon ranging instead of just new regions? 
 
 #SDK Context
 Used for initializing Ble and Exchange clients
@@ -57,17 +58,15 @@ Used to control ble scanning
 * stopRanging
 
 ## Callbacks 
-* exchangeDidBind
- * BOOL didBind
-* didStartRanging
-* didStopRanging
+* didStartRanging _remove?_
+* didStopRanging _remove?_
 * didEnterLocation 
  * SLMLocation location
 * didEnterNewClosestRegion 
  * SLMBLERegion region
-* didEnterRegion
+* didEnterRegion _probably remove?_
  * SLMBLERegion region
-* didExitRegion
+* didExitRegion _may be difficult in Android_
  *SLMBLERegion region
 
 # Exchange Client
