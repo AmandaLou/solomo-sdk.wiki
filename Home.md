@@ -47,6 +47,8 @@ Used for initializing Ble and Exchange clients
 * String auth0_tenant
 * _String micello_apiKey?_
 * _Boolean debug?_
+**How about serverEnvironment, performRogueScanning and performHealthScanning?** 
+
 
 #Ble Client
 Used to control ble scanning
