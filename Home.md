@@ -18,8 +18,8 @@ SOLOMO SDK
  * [[Content Consumption|Home#content-consumption]]
  * [[Check In|Home#check-in]]
 
-* [[Auth0 things|Home#auth0]]
-* [[Map things|Home#micello-maps]]
+* [[Auth0|Home#auth0]]
+* [[Map|Home#micello-maps]]
 
 ## Android Specific
  * Rogue Scanning
