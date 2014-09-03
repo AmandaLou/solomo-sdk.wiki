@@ -4,7 +4,7 @@ SOLOMO SDK
 
 
 ## BLE Client
- * Ranging Beacons
+ * [[Ranging Beacons|Home#methods]]
  * Settings (scanning frequency, etc)
   * helps Android Battery life
   * frequency/kind of updated sent to Geo
@@ -42,6 +42,7 @@ Used for initializing Ble and Exchange clients
 * String auth0_clientId
 * String auth0_tenant
 * String micello_apiKey?
+* Boolean debug?
 
 #Ble Client
 Used to control ble scanning
