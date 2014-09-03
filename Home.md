@@ -20,8 +20,8 @@ blah
  * [[Content Click Through|Home#content-consumption]]
  * Check In
 
- * [[Auth0 things|Home#auth0]]
- * [[Map things|Home#micello-maps]]
+* [[Auth0 things|Home#auth0]]
+* [[Map things|Home#micello-maps]]
 
 ## Android Specific
  * Rogue Scanning
