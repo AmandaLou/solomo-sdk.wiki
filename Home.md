@@ -35,6 +35,7 @@ SOLOMO SDK
 * Should we expose individual beacon ranging instead of just new regions?
 * How will we handle too many beacons?
 * How are we using Geo-fencing? 
+* How many overloaded methods to we want? Still use the searchCriteria one? 
 
 #SDK Context
 Used for initializing Ble and Exchange clients
