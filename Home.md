@@ -92,6 +92,9 @@ Used to access the SOLOMO Web Api
  * int startIndex 
  * int max
 
+* getLocations
+ * Guid applicationId
+
 ## Beacons
 * GetBeacons
  * Guid locationId
