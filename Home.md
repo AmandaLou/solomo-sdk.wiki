@@ -63,6 +63,7 @@ Used to control ble scanning
 * stopRanging
 
 **currently in Android: listenForLocations / stopListeningForLocations and listenForClosestRegion / stopListeningForClosestRegion**
+
 **Should we expose individual beacon ranging instead of just new regions?**
 
 ## Callbacks 
@@ -171,12 +172,12 @@ Used to access the SOLOMO Web Api
  * String deviceId
  * String userId
    
-## Auth0 **?call it User?**
+## Auth0 **?better name?**
 * Authorize (opens widget, closes with auth0 id)
-* FetchProfile **call it getProfile**
+* getProfile 
  * String auth0UserId
-
-**What about logoutUser and getProfileByToken?** 
+*logout
+**What about getProfileByToken?** 
 
 ## Micello Maps
 Can we not?
