@@ -165,10 +165,12 @@ Used to access the SOLOMO Web Api
  * String deviceId
  * String userId
    
-## Auth0
+## Auth0 **call it User?**
 * Authorize (opens widget, closes with auth0 id)
-* FetchProfile
+* FetchProfile **call it getProfile**
  * String auth0UserId
+
+**What about logoutUser and geProfileByToken** 
 
 ## Micello Maps
 Can we not?
