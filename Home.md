@@ -41,8 +41,8 @@ Used for initializing Ble and Exchange clients
 * String servicesClientSecret
 * String auth0_clientId
 * String auth0_tenant
-* String micello_apiKey?
-* Boolean debug?
+* _String micello_apiKey?_
+* _Boolean debug?_
 
 #Ble Client
 Used to control ble scanning
@@ -190,4 +190,3 @@ or simplest form - if you want more customization you can't use it
  * annotation text
 * removeItem
  * String itemId (this was returned from addItem)
-
