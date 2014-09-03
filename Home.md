@@ -3,7 +3,7 @@ SOLOMO SDK
 # Introduction
 
 
-## BLE Client
+## BLEClient
  * [[Ranging Beacons|Home#methods]]
  * Settings (scanning frequency, etc)
   * helps Android Battery life
