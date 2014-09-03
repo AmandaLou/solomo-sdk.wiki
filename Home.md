@@ -7,7 +7,8 @@ SOLOMO SDK
  * [[Ranging Beacons|Home#methods]]
  * Settings (scanning frequency, etc)
   * helps Android Battery life
-  * frequency/kind of updated sent to Geo
+  * frequency/kind of updated sent to Geo **would rather have it in SdkContext** 
+
 
 ## ExchangeClient
  * [[Application|Home#application]]
