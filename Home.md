@@ -16,8 +16,8 @@ blah
  * [[Beacons|Home#beacons]]
  * [[Business(es)|Home#businesses]]
  * [[Content|Home#content]]
- * [[Content Impression|Home#Content Consumption]]
- * [[Content Click Through|Home#Content Consumption]]
+ * [[Content Impression|Home#Content_Consumption]]
+ * [[Content Click Through|Home#Content_Consumption]]
  * Check In
 
 
