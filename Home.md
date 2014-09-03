@@ -63,6 +63,7 @@ Used to control ble scanning
 * stopRanging
 
 **currently in Android: listenForLocations / stopListeningForLocations and listenForClosestRegion / stopListeningForClosestRegion**
+**Should we expose individual beacon ranging instead of just new regions?**
 
 ## Callbacks 
 * didStartRanging _remove?_
