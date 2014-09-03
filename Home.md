@@ -33,6 +33,7 @@ SOLOMO SDK
 # Open Questions
  * Where does getting app info belong?
  * Getting beacons?
+ * posting beacon updates (can users do that at all, or just a setting in beacon client)
 
 #SDK Context
 Used for initializing Ble and Exchange clients
