@@ -36,7 +36,26 @@ blah
  * Getting beacons?
 
 
-# More 
+#Ble Client
+methods
+* listenForClosestRegion 
+ * `IEnumerable<Region>` regions
+* bind
+* startRanging
+* stopRanging
+Callbacks 
+* exchangeDidBind
+ * BOOL didBind
+* didStartRanging
+* didStopRanging
+* didEnterLocation 
+ * SLMLocation location
+* didEnterNewClosestRegion 
+ * SLMBLERegion region
+* didEnterRegion
+ * SLMBLERegion region
+* didExitRegion
+ *SLMBLERegion region
 
 # Exchange Client
 Used to access the SOLOMO Web Api
@@ -142,5 +161,4 @@ Get Beacons
 
 ## Micello Maps
 Can we not?
-
 
