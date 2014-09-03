@@ -37,13 +37,15 @@ blah
 
 
 #Ble Client
-methods
+
+## Methods
 * listenForClosestRegion 
  * `IEnumerable<Region>` regions
 * bind
 * startRanging
 * stopRanging
-Callbacks 
+
+## Callbacks 
 * exchangeDidBind
  * BOOL didBind
 * didStartRanging
