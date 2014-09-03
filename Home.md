@@ -15,8 +15,7 @@ SOLOMO SDK
  * [[Beacons|Home#beacons]]
  * [[Business(es)|Home#businesses]]
  * [[Content|Home#content]]
- * [[Content Impression|Home#content-consumption]]
- * [[Content Click Through|Home#content-consumption]]
+ * [[Content Consumption|Home#content-consumption]]
  * [[Check In|Home#check-in]]
 
 * [[Auth0 things|Home#auth0]]
