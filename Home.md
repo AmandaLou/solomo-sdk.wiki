@@ -50,10 +50,10 @@ Used to control ble scanning
 
 ## Methods
 * bind
-* listenForClosestRegion 
- * `IEnumerable<Region>` regions
+* _listenForClosestRegion - remove and do this in startRanging?_
+ * `IEnumerable<BeaconRegions>` beaconRegions
 * startRanging
- * `IEnumerable<Beacon>` beacons
+ * `IEnumerable<BeaconRegion>` beaconRegions
 * stopRanging
 
 ## Callbacks 
