@@ -93,7 +93,8 @@ Used to access the SOLOMO Web Api
  * int max
 
 ## Beacons
-Get Beacons
+* GetBeacons
+ * Guid locationId
 
 ##Content
 
