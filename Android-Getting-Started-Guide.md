@@ -128,5 +128,5 @@ ContextWrapper context = new ContextWrapperBase(this);
 BleClient mBleClient = new BleClient(context, sdkContext);
 ``` 
 
-First create a ContextWrapper object by passing in the current context (android.content.Context), then pass that object along with the SdkContext to the constructor of the BleClient class. 
+First create a ContextWrapper object by passing in the current context (android.content.Context), then pass that object to the constructor of the BleClient class along with the SdkContext. 
  
