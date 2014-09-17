@@ -31,7 +31,6 @@ Additional, add these depended JARs to you lib folder:
 * spring-android-rest-template-1.0.1.RELEASE.jar
 
 You will also need to add these additional entries to your application’s AndroidManifest.xml file:
-
 ```
 <uses-permission android:name="android.permission.INTERNET" />
 <uses-permission android:name="android.permission.BLUETOOTH" />
@@ -53,7 +52,6 @@ You will also need to add these additional entries to your application’s Andro
 Create an instance of the SDKContext class. It will be needed to communicate with the SDK. The class contains configuration items such as the application ID, API keys etc.
 
 Here is an example:
-
 ```
 SampleApplication.sdkContext = new SdkContext();
 sdkContext.setxClientId("117d5axx");
