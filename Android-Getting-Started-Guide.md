@@ -79,7 +79,16 @@ IExchangeClient exchangeClient = new ExchangeClient(sdkContext);
   
 ### Use ExchangeClient to retrieve data synchronously 
 
+See below an example on how to use the ExchangeClient to retrieve data - in this case the locations that are associated with the app - using a synchronous call: 
 
+```
+Collection<Location> locations = exchangeClient.getLocationsForApplication();
+```
 
+Remember that this call needs to be executed in the background (e.g. in an AsyncTask) since it does call the Exchange back end. 
+
+### Use ExchangeClient to retrieve data asynchronously through a callback  
+
+ 
 
 ## BleClient  
