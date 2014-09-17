@@ -46,4 +46,7 @@ To start using the SLMBLEClient, setup the client using your SOLOMO Client ids a
 ```
 
 You can then add delegates to listen to the callbacks.
-`[SLMBLEClient sharedClient] addDelegate: self];`
+
+```[SLMBLEClient sharedClient] addDelegate: self];```
+
+###Implementing the SLMBLEClientDelegate
