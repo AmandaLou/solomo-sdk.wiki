@@ -3,6 +3,7 @@
 This document describes how to setup, configure and use the Android SOLOMO Exchange SDK. 
 For more details please see the sample application that comes with the SDK. 
 
+
 ## Setup
 
 The preferred way of using the SDK is integrating it as an Android Library into an Android Studio project that uses Gradle. We also provide instructions and JAR files if you are still using Eclipse.   
@@ -47,9 +48,10 @@ You will also need to add these additional entries to your application’s Andro
 <service android:name="com.solomotechnology.exchange.client.ble.BleService" />
 ```
 
-## Configure SdkContext
 
-Create an instance of the SDKContext class. It will be needed to communicate with the SDK. The class contains configuration items such as the application ID, API keys etc.
+## SdkContext
+
+Create an instance of the SDKContext class. It will be needed to communicate with the SDK. The class contains configuration items such as the application ID, API keys etc. You set the values as they fir for your configuration. 
 
 Here is an example:
 ```
@@ -62,6 +64,22 @@ sdkContext.setSendRangedBeaconsProximityUpdates(true);
 ```
 
 
-## Use ExchangeClient
+## ExchangeClient
 
-## Use BleClient  
+Use the ExchangeClient class to communicate with SOLOMO Exchange. In most cases you will ask for data such as locations, content, application information etc.  
+Each method has a synchronous and an asynchronous implementation. For the latter you provide a callback of type ExchangeClientResultCallback. The callback will be invoked as soon as data has been returned from Exchange. 
+
+### Create ExchangeClient
+
+First, create a new instance by passing in the SDKContext: 
+
+```
+IExchangeClient exchangeClient = new ExchangeClient(sdkContext);
+``` 
+  
+### Use ExchangeClient to retrieve data synchronously 
+
+
+
+
+## BleClient  
