@@ -6,7 +6,7 @@ Weird SOLOMO App setup...
 
 ## Using ExchangeClient
 
-To start using the ExchangeClient. Setup the client using your SOLOMO Client ids and ApplicationId. Must do this before you call it anywhere. It is recommended to do this in the AppDelegate startup.
+To start using the ExchangeClient, setup the client using your SOLOMO Client ids and ApplicationId. Must do this before you call it anywhere. It is recommended to do this in the AppDelegate startup.
 ```
 - (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions
 {
@@ -30,3 +30,20 @@ You can then use the ExchangeClient to access SOLOMO Exchange Services. For exam
             
         }];
 ```
+
+
+## Using SLMBLEClient
+To start using the SLMBLEClient, setup the client using your SOLOMO Client ids and ApplicationId. Must do this before you call it anywhere. It is recommended to do this in the AppDelegate startup.
+```
+- (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions
+{
+    [SLMBLEClient setupWithClientId:@"7fd74017" andClientSecret:@"39b102d432d9e456dfb5bbc9db750237" andApplicationId:@"878ddce4-b688-48e1-83eb-0af682bc2569"];
+        
+    //set your error level
+    [SLMBLEClient setLogLevel:SLM_LOGLEVEL_ERROR];
+
+...your app code
+```
+
+You can then add delegates to listen to the callbacks.
+`[SLMBLEClient sharedClient] addDelegate: self];`
