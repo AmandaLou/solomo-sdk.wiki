@@ -104,7 +104,7 @@ exchangeClient.getLocationsForApplication(new ExchangeClientResultCallback<Colle
 );
 ```
 
-You would use the ExchangeClient in similar fashion to retrieve 
+You would use the ExchangeClient in similar fashion to retrieve
 * Content 
 * Businesses 
 * Application data 
