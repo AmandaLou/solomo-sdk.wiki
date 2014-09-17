@@ -86,6 +86,12 @@ See below an example on how to use the ExchangeClient to retrieve data - in this
 Collection<Location> locations = exchangeClient.getLocationsForApplication();
 ```
 
+or an example on how to retrieve all BLE regions: 
+
+```
+Collection<BleRegion> bleRegions = exchangeClient.getBeaconRegionsForApplication(); 
+```
+ 
 Remember that this call needs to be executed in the background (e.g. in an AsyncTask) since it does call the Exchange back end. 
 
 ### Use ExchangeClient to retrieve data asynchronously through a callback  
@@ -121,7 +127,7 @@ Use the BleClient class to start and stop BLE scanning and to provide a callback
 
 ### Create BleClient
 
-Here is how to create an instance of the BleClient class. 
+Here is how to create an instance of the BleClient class: 
 
 ```
 ContextWrapper context = new ContextWrapperBase(this);
@@ -129,4 +135,19 @@ BleClient mBleClient = new BleClient(context, sdkContext);
 ``` 
 
 First create a ContextWrapper object by passing in the current context (android.content.Context), then pass that object to the constructor of the BleClient class along with the SdkContext. 
+
+### Start and stop BLE scanning 
+
+Once you have a BleClient instance created, simply start BLE scanning by calling the listenForBleEvents method on it. You will need to pass in the BLE regions (which contain BLE beacons) that you want to scan for and a callback object (this in the sample below - more about that in the next section). The list of BLE regions can be retrieved for the whole app as shown in the ExchangeClient section above or for a specific location (also using the ExchangeClient). Here is an example: 
+
+```
+mBleClient.listenForBleEvents(bleRegions, this); 
+```  
+
+### Retrieve scanning results 
+
+
+### Switch between background and foreground modes  
+
+
  
