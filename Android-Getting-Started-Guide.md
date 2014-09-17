@@ -116,3 +116,17 @@ You also use the ExchangeClient to check-in a device and to indicate when conten
 
 
 ## BleClient  
+
+Use the BleClient class to start and stop BLE scanning and to provide a callback in order to retrieve scanning results. 
+
+### Create BleClient
+
+Here is how to create an instance of the BleClient class. 
+
+```
+ContextWrapper context = new ContextWrapperBase(this);
+BleClient mBleClient = new BleClient(context, sdkContext);
+``` 
+
+First create a ContextWrapper object by passing in the current context (android.content.Context), then pass that object along with the SdkContext to the constructor of the BleClient class. 
+ 
