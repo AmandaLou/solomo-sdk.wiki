@@ -19,6 +19,19 @@ Add these dependencies to you Android project:
 
 ### Using Eclipse
 
+Add the solomo-exchange-sdk-1.0.jar and android-ibeacon-library-1.0.jar files to your Eclipse Android project (just add them into the lib folder).  
+
+Additional, add these depended JARs to you lib folder:   
+* jackson-core-asl-1.9.2.jar 
+* jackson-jaxrs-1.9.2.jar 
+* jackson-mapper-asl-1.9.2.jar 
+* jackson-xc-1.9.2.jar 
+* joda-time-2.2.jar 
+* spring-android-core-1.0.1.RELEASE.jar 
+* spring-android-rest-template-1.0.1.RELEASE.jar
+
+You will also need to add these additional entries to your application’s AndroidManifest.xml file:
+
 ## Configure SdkContext
 
 ## Use ExchangeClient
