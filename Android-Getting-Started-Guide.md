@@ -144,6 +144,12 @@ Once you have a BleClient instance created, simply start BLE scanning by calling
 mBleClient.listenForBleEvents(bleRegions, this); 
 ```  
 
+To stop the scanning and listening for scan results call the stopListeningForBleEvents method:  
+
+```
+mBleClient.stopListeningForBleEvents();
+```
+
 ### Retrieve scanning results 
 
 
