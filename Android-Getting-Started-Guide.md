@@ -103,7 +103,6 @@ exchangeClient.getLocationsForApplication(new ExchangeClientResultCallback<Colle
   }
 );
 ```
- 
- 
+  
 
 ## BleClient  
