@@ -50,6 +50,20 @@ You will also need to add these additional entries to your application’s Andro
 
 ## Configure SdkContext
 
+Create an instance of the SDKContext class. It will be needed to communicate with the SDK. The class contains configuration items such as the application ID, API keys etc.
+
+Here is an example:
+
+```
+SampleApplication.sdkContext = new SdkContext();
+sdkContext.setxClientId("117d5axx");
+sdkContext.setxClientSecret("d635670b3f57017f68969620d8065a00");
+sdkContext.setAppId(UUID.fromString("878ddce4-b688-48e1-83eb-0af682bc2569")); 
+sdkContext.setSendClosestRegionProximityUpdate(false);
+sdkContext.setSendRangedBeaconsProximityUpdates(true);
+```
+
+
 ## Use ExchangeClient
 
 ## Use BleClient  
