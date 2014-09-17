@@ -89,6 +89,21 @@ Remember that this call needs to be executed in the background (e.g. in an Async
 
 ### Use ExchangeClient to retrieve data asynchronously through a callback  
 
+To retrieve the app's associated locations via a callback you could do something like this:
+
+```
+exchangeClient.getLocationsForApplication(new ExchangeClientResultCallback<Collection<Location>>() {
+	@Override
+	public void handleResponse(ExchangeClientResponse<Collection<Location>> response) {
+		if (response.getResult() != null) {
+			Collection<Location> locations = response.getResult();
+			// Do something with the locations you received 
+		}
+	}
+  }
+);
+```
+ 
  
 
 ## BleClient  
