@@ -103,6 +103,8 @@ exchangeClient.getLocationsForApplication(new ExchangeClientResultCallback<Colle
   }
 );
 ```
-  
+
+See the SDK documentation including the JavaDoc for a complete list of data that can be retrieved using the ExchangeClient. It also lists the parameters that need to be specified when calling the different methods.   
+
 
 ## BleClient  
