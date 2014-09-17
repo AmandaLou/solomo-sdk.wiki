@@ -104,7 +104,14 @@ exchangeClient.getLocationsForApplication(new ExchangeClientResultCallback<Colle
 );
 ```
 
-See the SDK documentation including the JavaDoc for a complete list of data that can be retrieved using the ExchangeClient. It also lists the parameters that need to be specified when calling the different methods.   
+You would use the ExchangeClient in similar fashion to retrieve 
+* Content 
+* Businesses 
+* Application data 
+* BleBeacons 
+
+See the SDK documentation including the JavaDoc for a complete list of data that can be retrieved using the ExchangeClient. It also lists the parameters that need to be specified when calling the different methods.  
+You also use the ExchangeClient to check-in a device and to indicate when content items have been delivered or viewed. 
 
 
 ## BleClient  
