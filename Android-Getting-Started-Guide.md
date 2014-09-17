@@ -64,6 +64,7 @@ sdkContext.setSendRangedBeaconsProximityUpdates(true);
 ```
 
 
+
 ## ExchangeClient
 
 Use the ExchangeClient class to communicate with SOLOMO Exchange. In most cases you will ask for data such as locations, content, application information etc.  
