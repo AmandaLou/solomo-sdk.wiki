@@ -32,6 +32,22 @@ Additional, add these depended JARs to you lib folder:
 
 You will also need to add these additional entries to your application’s AndroidManifest.xml file:
 
+```
+<uses-permission android:name="android.permission.INTERNET" />
+<uses-permission android:name="android.permission.BLUETOOTH" />
+<uses-permission android:name="android.permission.BLUETOOTH_ADMIN" />
+<service android:enabled="true"
+	android:exported="true"
+	android:isolatedProcess="false"
+	android:label="iBeacon"
+	android:name="com.radiusnetworks.ibeacon.service.IBeaconService">
+</service>
+<service android:enabled="true"
+	android:name="com.radiusnetworks.ibeacon.IBeaconIntentProcessor">
+</service>
+<service android:name="com.solomotechnology.exchange.client.ble.BleService" />
+```
+
 ## Configure SdkContext
 
 ## Use ExchangeClient
