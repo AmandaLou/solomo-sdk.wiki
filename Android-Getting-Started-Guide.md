@@ -196,5 +196,10 @@ public void onRangedBeacons(final List<BleBeacon> rangedBeacons) {
  
 ### Switch between background and foreground modes  
 
+If you have the SDK keep scanning when the application is in the background you might want to reduce the scanning rate in order to reduce battery consumption. To do that you can set the scanning mode to background scanning. You do that my calling setToBackgroundMode on the BleClient. Call setToForegroundMode to put it back into foreground mode. 
 
+```
+mBleClient.setToBackgroundMode();
+mBleClient.setToForegroundMode();
+``` 
  
