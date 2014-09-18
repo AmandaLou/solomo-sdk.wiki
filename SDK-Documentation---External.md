@@ -1,9 +1,10 @@
 # Introduction 
 
 The SOLOMO Exchange SDK can be used to create applications that use SOLOMO Exchange and BLE engagement.  
+
 It is currently available for iOS and Android.  
 
-As the SDK consumer, you would mainly interact with two classes:
+As the SDK consumer, you mainly interact with two classes:
 * the Exchange Client and
 * the Ble Client
 
