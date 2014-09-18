@@ -22,7 +22,7 @@ Add these dependencies to you Android project:
 
 Add the solomo-exchange-sdk-1.0.jar and android-ibeacon-library-1.0.jar files to your Eclipse Android project (just add them into the lib folder).  
 
-Additional, add these depended JARs to you lib folder:   
+Additional, add these depended JARs to your lib folder:   
 * jackson-core-asl-1.9.2.jar 
 * jackson-jaxrs-1.9.2.jar 
 * jackson-mapper-asl-1.9.2.jar 
@@ -51,7 +51,7 @@ You will also need to add these additional entries to your application’s Andro
 
 ## SdkContext
 
-Create an instance of the SDKContext class. It will be needed to communicate with the SDK. The class contains configuration items such as the application ID, API keys etc. You set the values based on your configuration.
+Create an instance of the SDKContext class. It is needed to communicate with the SDK. The class contains configuration items such as the application ID, API keys etc. You set the values based on your configuration.
 As the very minimum you will need the application ID and the API keys. Please contact SOLOMO to obtain that information.  
 
 Here is an example:
@@ -68,8 +68,8 @@ sdkContext.setSendRangedBeaconsProximityUpdates(true);
 
 ## ExchangeClient
 
-Use the ExchangeClient class to communicate with SOLOMO Exchange. In most cases you will ask for data such as locations, content, application information etc.  
-Each method has a synchronous and an asynchronous implementation. For the latter you provide a callback of type ExchangeClientResultCallback. The callback will be invoked as soon as data has been returned from Exchange. 
+Use the ExchangeClient class to communicate with SOLOMO Exchange. In most cases, you will ask for data such as locations, content, application information etc.  
+Each method has a synchronous and an asynchronous implementation. For the latter, you provide a callback of type ExchangeClientResultCallback. The callback will be invoked as soon as data has been returned from Exchange. 
 
 ### Create ExchangeClient
 
@@ -81,7 +81,7 @@ IExchangeClient exchangeClient = new ExchangeClient(sdkContext);
   
 ### Use ExchangeClient to retrieve data synchronously 
 
-See below an example on how to use the ExchangeClient to retrieve data - in this case the locations that are associated with the app - using a synchronous call: 
+See below an example on how to use the ExchangeClient to retrieve data - in this case, the locations that are associated with the app - using a synchronous call: 
 
 ```
 Collection<Location> locations = exchangeClient.getLocationsForApplication();
@@ -93,7 +93,7 @@ or an example on how to retrieve all BLE regions:
 Collection<BleRegion> bleRegions = exchangeClient.getBeaconRegionsForApplication(); 
 ```
  
-Remember that this call needs to be executed in the background (e.g. in an AsyncTask) since it does call the Exchange back end. 
+Remember that these calls needs to be executed in the background (e.g. in an AsyncTask) since they do call the Exchange back end. 
 
 ### Use ExchangeClient to retrieve data asynchronously through a callback  
 
@@ -119,7 +119,7 @@ You would use the ExchangeClient in similar fashion to retrieve
 * BleBeacons 
 
 See the SDK documentation including the JavaDoc for a complete list of data that can be retrieved using the ExchangeClient. It also lists the parameters that need to be specified when calling the different methods.  
-You also use the ExchangeClient to check-in a device and to indicate when content items have been delivered or viewed. 
+You also use the ExchangeClient to check-in a device to a location and to indicate when content items have been delivered or viewed. 
 
 
 ## BleClient  
@@ -139,7 +139,7 @@ First create a ContextWrapper object by passing in the current context (android.
 
 ### Start and stop BLE scanning 
 
-Once you have a BleClient instance created, simply start BLE scanning by calling the listenForBleEvents method on it. You will need to pass in the BLE regions (which contain BLE beacons) that you want to scan for and a callback object (this in the sample below - more about that in the next section). The list of BLE regions can be retrieved for the whole app as shown in the ExchangeClient section above or for a specific location (also using the ExchangeClient). Here is an example: 
+Once you have a BleClient instance created, simply start BLE scanning by calling the listenForBleEvents method on it. You will need to pass in the BLE regions (which contain BLE beacons) that you want to scan for and a callback object ("this" in the sample below - more about that in the next section). The list of BLE regions can be retrieved for the whole app as shown in the ExchangeClient section above or for a specific location (also using the ExchangeClient). Here is an example on how to start BLE scanning: 
 
 ```
 mBleClient.listenForBleEvents(bleRegions, this); 
@@ -153,7 +153,7 @@ mBleClient.stopListeningForBleEvents();
 
 ### Retrieve scanning results 
 
-When calling listenForBleEvents, a callback needs to be provided. The callback needs to implement the BleEventHandler interface which as the following three methods:
+When calling listenForBleEvents, a callback needs to be provided. The callback needs to implement the BleEventHandler interface which has the following three methods:
 
 ```
 void onLocationEntered(UUID locationId)
@@ -165,7 +165,7 @@ void onRangedBeacons(List<BleBeacon> rangedBeacons)
 
 onLocationEntered provides the location ID of the location that was newly entered. This is triggered only once per location.
 
-onNewClosestRegion provides an BleNewClosestRegionEvent which contains the region and beacon of the newly closest region. This is only triggered if a new closest region was entered and the proximity requirement for the beacon was met. 
+onNewClosestRegion provides a BleNewClosestRegionEvent which contains the region and beacon of the newly closest region. This is only triggered if a new closest region was entered and the proximity requirement (Immediate | Near | Far) for the beacon was met. 
 
 onRangedBeacons provides a list of beacons that were detected during the last ranging period. The list is ordered by accuracy. This is triggered after each scanning period has been completed.  
 
