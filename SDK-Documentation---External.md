@@ -45,12 +45,12 @@ On iOS, BLE scanning is controlled by the operating system. The SDK works with t
 
 On Android, BLE scanning is more configurable. The SDK default setting are as follows:  
 
-_In foreground_ 
-scan period: 1100 milliseconds 
+_In foreground_   
+scan period: 1100 milliseconds  
 pause between scanning: 0 milliseconds
 
-_In background_
-scan period: 2000 milliseconds 
+_In background_  
+scan period: 2000 milliseconds  
 pause between scanning: 1 minute
 
 a scan period consists of data collected over 3 seconds 
