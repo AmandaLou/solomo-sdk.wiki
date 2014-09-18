@@ -219,5 +219,5 @@ The sample app that is part of the SDK and is a sample implementation the follow
   
 ## More information
 
-For more information please see the JavaDoc pages that have been created for all components as well as the sample app that comes with the SDK. 
+For more information please see the JavaDoc pages that have been created for all components as well as refer to the sample app. 
  
