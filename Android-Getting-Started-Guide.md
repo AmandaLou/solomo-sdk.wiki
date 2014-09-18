@@ -202,4 +202,8 @@ If you have the SDK keep scanning when the application is in the background you 
 mBleClient.setToBackgroundMode();
 mBleClient.setToForegroundMode();
 ``` 
+
+## More information
+
+For more information please see the JavaDoc pages that have been created for all components. 
  
