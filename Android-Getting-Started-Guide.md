@@ -152,7 +152,7 @@ mBleClient.stopListeningForBleEvents();
 
 ### Retrieve scanning results 
 
-When calling listenForBleEvents, a callback needs to be provided. The callback needs to implement the following three methods:
+When calling listenForBleEvents, a callback needs to be provided. The callback needs to implement the BleEventHandler interface which as the following three methods:
 
 ```
 void onLocationEntered(UUID locationId)
@@ -168,6 +168,32 @@ onNewClosestRegion provides an BleNewClosestRegionEvent which contains the regio
 
 onRangedBeacons provides a list of beacons that were detected during the last ranging period. The list is ordered by accuracy. This is triggered after each scanning period has been completed.  
 
+Generally, an activity, a service or a subclass of the application class would implement these methods. For example 
+
+```
+public class ScanningActivity extends Activity implements BleEventHandler
+...
+@Override
+public void onLocationEntered(final UUID locationId) {
+	// Do something like welcoming the user to the location 
+}
+
+@Override
+public void onNewClosestRegion(final BleNewClosestRegionEvent newClosestRegionEvent) {
+	// Get the region and/or beacon 
+	Region region = newClosestRegionEvent.getRegion();
+	BleBeacon beacon = newClosestRegionEvent.getBeacon();
+
+	// Do something with them. For example, get the tags and check for content
+	List<String> tags = newClosestRegionEvent.getRegion().getTags();
+}
+
+@Override
+public void onRangedBeacons(final List<BleBeacon> rangedBeacons) {
+	// Do something with the list of beacons 
+}
+```
+ 
 ### Switch between background and foreground modes  
 
 
