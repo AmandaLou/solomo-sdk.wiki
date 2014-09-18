@@ -144,7 +144,7 @@ Once you have a BleClient instance created, simply start BLE scanning by calling
 mBleClient.listenForBleEvents(bleRegions, this); 
 ```  
 
-To stop the scanning and listening for scan results call the stopListeningForBleEvents method:  
+To stop the scanning and listening for scan results, call the stopListeningForBleEvents method:  
 
 ```
 mBleClient.stopListeningForBleEvents();
@@ -152,6 +152,15 @@ mBleClient.stopListeningForBleEvents();
 
 ### Retrieve scanning results 
 
+When calling listenForBleEvents, a callback needs to be provided. The callback needs to implement the following 3 methods:
+
+```
+void onLocationEntered(UUID locationId)
+
+void onNewClosestRegion(BleNewClosestRegionEvent newClosestRegionEvent)
+
+void onRangedBeacons(List<BleBeacon> rangedBeacons)
+```
 
 ### Switch between background and foreground modes  
 
