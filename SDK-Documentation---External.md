@@ -65,7 +65,7 @@ This can be enabled / disabled.
 
 # Limitations 
 
-On iOS, 
+On iOS, background BLE scanning is controlled by the operating system and it might take up to 15 minutes for a location or region entry to be detected.  
 
 # Getting Started 
 See the getting started guides for both Android and iOS for more detailed information. 
