@@ -40,5 +40,5 @@ You will get notified when the device enters a new region that is closer than th
 You will get notified after each scan cycle if beacons were discovered during that cycle. It provides the list of the discovered beacons ordered by distance to the device. 
 
 
-# Getting started 
-See the getting started guides for both Android and iOS for detailed information. 
+# Getting Started 
+See the getting started guides for both Android and iOS for more detailed information. 
