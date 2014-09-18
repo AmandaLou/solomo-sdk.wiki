@@ -28,20 +28,20 @@ to Exchange.
 
 # BLE Client
 
-Use the Ble Client to start and stop BLE scanning and to provide a callback in order to retrieve scanning results.  
-You you have the option to receive notifications for the following three events: 
+Use the BlE Client to start and stop BLE scanning and to retrieve scanning results.  
+You have the option to receive notifications for the following three events: 
 
 **on location entered**  
-You will get notified when the device enters a new location as defined in Exchange. In this case you might want to welcome the user to the location or ask the user to check into the location. 
+You will get notified when the device enters a new location as defined in Exchange. In this case, you might want to welcome the user to the location and/or ask the user to check into the location. 
 
 **on new closest region**  
-You will get notified when the device enters a new region that is closer than the currently closest region. In this case you might want to show new / different content to the user.  
+You will get notified when the device enters a new region that is closer than the currently closest region. In this case, you might want to show new / different content to the user.  
 
 **on ranged beacons**  
 You will get notified after each scan cycle if beacons were discovered during that cycle. It provides the list of the discovered beacons ordered by distance to the device. 
 
 # BLE Scanning
-On iOS, BLE scanning is controlled by the operating system. The SDK works with the operating system and provides convenient methods to receive the scan results. 
+On iOS, BLE scanning is controlled by the operating system. The SDK works with the operating system and provides convenient methods to receive and optimize scan results. 
 
 On Android, BLE scanning is more configurable. The SDK default setting are as follows:  
 
@@ -53,9 +53,11 @@ _In background_
 scan period: 2000 milliseconds  
 pause between scanning: 1 minute
 
-Every 3 seconds the collected scan data is being evaluated and an event might be raised (see above).  
+The SDK can be switched between foreground and background modes. 
 
-All of these settings are configurable.   
+Every 3 seconds the collected scan data is being evaluated and events might be raised (see above).  
+
+All of these settings are configurable.    
 
 # BLE analytics 
 
