@@ -30,13 +30,13 @@ to Exchange.
 Use the Ble Client to start and stop BLE scanning and to provide a callback in order to retrieve scanning results.  
 You you have the option to receive notifications for the following three events: 
 
-on location entered  
+**on location entered**  
 You will get notified when the device enters a new location as defined in Exchange. In this case you might want to welcome the user to the location or ask the user to check into the location. 
 
-on new closest region  
+**on new closest region**  
 You will get notified when the device enters a new region that is closer than the currently closest region. In this case you might want to show new / different content to the user.  
 
-on ranged beacons  
+**on ranged beacons**  
 You will get notified after each scan cycle if beacons were discovered during that cycle. It provides the list of the discovered beacons ordered by distance to the device. 
 
 
