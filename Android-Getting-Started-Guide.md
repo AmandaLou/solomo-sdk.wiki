@@ -206,5 +206,5 @@ mBleClient.setToForegroundMode();
 
 ## More information
 
-For more information please see the JavaDoc pages that have been created for all components. 
+For more information please see the JavaDoc pages that have been created for all components as well as the sample app that comes with the SDK. 
  
