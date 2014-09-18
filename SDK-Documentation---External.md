@@ -16,7 +16,14 @@ It provides methods to retrieve
 * locations 
 * content
 * businesses 
+
 as defined in Exchange. 
+
+You would also use it to post 
+* device check-in information and
+* content analytics (content delivered / viewed) 
+
+to Exchange. 
 
 # Getting started 
 See the getting started guides for both Android and iOS for detailed information. 
