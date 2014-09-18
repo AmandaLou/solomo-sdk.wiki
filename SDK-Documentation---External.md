@@ -41,7 +41,19 @@ You will get notified when the device enters a new region that is closer than th
 You will get notified after each scan cycle if beacons were discovered during that cycle. It provides the list of the discovered beacons ordered by distance to the device. 
 
 # BLE Scanning
+On iOS, BLE scanning is controlled by the operating system. The SDK works with the operating system and provides convenient methods to receive the scan results. 
 
+On Android, BLE scanning is more configurable. The SDK default setting are as follows:  
+
+_In foreground_ 
+scan period: 1100 milliseconds 
+pause between scanning: 0 milliseconds
+
+_In background_
+scan period: 2000 milliseconds 
+pause between scanning: 1 minute
+
+a scan period consists of data collected over 3 seconds 
 
 # Limitations 
 
