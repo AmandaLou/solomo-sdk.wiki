@@ -40,6 +40,11 @@ You will get notified when the device enters a new region that is closer than th
 **on ranged beacons**  
 You will get notified after each scan cycle if beacons were discovered during that cycle. It provides the list of the discovered beacons ordered by distance to the device. 
 
+# BLE Scanning
+
+
+# Limitations 
+
 
 # Getting Started 
 See the getting started guides for both Android and iOS for more detailed information. 
