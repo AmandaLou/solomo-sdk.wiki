@@ -197,7 +197,7 @@ public void onRangedBeacons(final List<BleBeacon> rangedBeacons) {
  
 ### Switch between background and foreground modes  
 
-If you have the SDK keep scanning when the application is in the background you might want to reduce the scanning rate in order to reduce battery consumption. To do that you can set the scanning mode to background scanning. You do that my calling setToBackgroundMode on the BleClient. Call setToForegroundMode to put it back into foreground mode. 
+If you have the SDK keep scanning when the application is in the background you might want to reduce the scanning rate in order to reduce battery consumption. To do that, you can set the scanning mode to background scanning. This is being done by calling setToBackgroundMode on the BleClient. Call setToForegroundMode to put it back into foreground mode. 
 
 ```
 mBleClient.setToBackgroundMode();
@@ -206,7 +206,7 @@ mBleClient.setToForegroundMode();
 
 ## Sample app
 
-The sample app that is part of the SDK and is a sample implementation the following high level functionality:
+The sample app that is part of the SDK and is a sample implementation of the following high level functionality:
 
 * On startup, the app's locations and BLE beacons/regions are retrieved and scanning is started. 
 * Unless the user opens the scan detail activity, scan results such as location entry and new closest regions are raised as notifications.
