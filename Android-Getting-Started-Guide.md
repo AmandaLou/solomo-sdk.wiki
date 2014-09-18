@@ -204,6 +204,19 @@ mBleClient.setToBackgroundMode();
 mBleClient.setToForegroundMode();
 ``` 
 
+## Sample app
+
+The sample app that is part of the SDK and is a sample implementation the following high level functionality:
+
+* On startup, the app's locations and BLE beacons/regions are retrieved and scanning is started. 
+* Unless the user opens the scan detail activity, scan results such as location entry and new closest regions are raised as notifications.
+* Selecting a notification opens the main activity of the application.
+* If  the scan detail activity is open, location entry, new closest regions and ranged beacons are handled and displayed by the activity. No notifications are shown. 
+* If the app goes into the background, background scanning is activated (the user will receive notifications if events happen). 
+* If app gets swiped closed, scanning and notifications continue (since we keep scanning in the background). 
+* If the app gets forced closed (via Application Manager), all scanning stops.
+
+  
 ## More information
 
 For more information please see the JavaDoc pages that have been created for all components as well as the sample app that comes with the SDK. 
