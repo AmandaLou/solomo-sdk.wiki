@@ -51,7 +51,8 @@ You will also need to add these additional entries to your application’s Andro
 
 ## SdkContext
 
-Create an instance of the SDKContext class. It will be needed to communicate with the SDK. The class contains configuration items such as the application ID, API keys etc. You set the values as they fir for your configuration. 
+Create an instance of the SDKContext class. It will be needed to communicate with the SDK. The class contains configuration items such as the application ID, API keys etc. You set the values based on your configuration.
+As the very minimum you will need the application ID and the API keys. Please contact SOLOMO to obtain that information.  
 
 Here is an example:
 ```
