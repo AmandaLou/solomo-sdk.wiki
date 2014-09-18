@@ -53,10 +53,19 @@ _In background_
 scan period: 2000 milliseconds  
 pause between scanning: 1 minute
 
-a scan period consists of data collected over 3 seconds 
+Every 3 seconds the collected scan data is being evaluated and an event might be raised (see above).  
+
+All of these settings are configurable.   
+
+# BLE analytics 
+
+The SDK can be configured to send BLE analytics data to SOLOMO Exchange so that it shows up in the Exchange analytics dashboards and on the real-time maps.  
+
+This can be enabled / disabled.  
 
 # Limitations 
 
+On iOS, 
 
 # Getting Started 
 See the getting started guides for both Android and iOS for more detailed information. 
