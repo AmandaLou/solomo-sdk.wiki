@@ -152,7 +152,7 @@ mBleClient.stopListeningForBleEvents();
 
 ### Retrieve scanning results 
 
-When calling listenForBleEvents, a callback needs to be provided. The callback needs to implement the following 3 methods:
+When calling listenForBleEvents, a callback needs to be provided. The callback needs to implement the following three methods:
 
 ```
 void onLocationEntered(UUID locationId)
@@ -161,6 +161,12 @@ void onNewClosestRegion(BleNewClosestRegionEvent newClosestRegionEvent)
 
 void onRangedBeacons(List<BleBeacon> rangedBeacons)
 ```
+
+onLocationEntered provides the location ID of the location that was newly entered. This is triggered only once per location.
+
+onNewClosestRegion provides an BleNewClosestRegionEvent which contains the region and beacon of the newly closest region. This is only triggered if a new closest region was entered and the proximity requirement for the beacon was met. 
+
+onRangedBeacons provides a list of beacons that were detected during the last ranging period. The list is ordered by accuracy. This is triggered after each scanning period has been completed.  
 
 ### Switch between background and foreground modes  
 
