@@ -1,3 +1,8 @@
+# Changelog
+
+## Release 1.0 (09/19/2014)
+Initial release. 
+
 # Introduction 
 
 The SOLOMO Exchange SDK can be used to create applications that use SOLOMO Exchange and BLE engagement.  
