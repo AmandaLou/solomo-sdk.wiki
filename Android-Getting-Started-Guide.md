@@ -3,7 +3,7 @@
 This document describes how to setup, configure and use the Android SOLOMO Exchange SDK. 
 For more details please see the sample application that comes with the SDK. 
 
-## Changelog
+## Change log
 
 ### Release 1.0 (09/19/2014)
 Initial release. 
