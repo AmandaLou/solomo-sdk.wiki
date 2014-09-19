@@ -1,3 +1,8 @@
+# Changelog
+
+### Release 1.0 (09/19/2014)
+Initial release. 
+
 # Getting Started
 
 Add the framework to your project...
