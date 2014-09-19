@@ -1,4 +1,4 @@
-# Changelog
+# Change log
 
 ### Release 1.0 (09/19/2014)
 Initial release. 
