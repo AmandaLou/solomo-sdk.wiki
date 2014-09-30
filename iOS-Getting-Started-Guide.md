@@ -45,6 +45,21 @@ To use a development environment
     [[ExchangeClient sharedClient].context setWebTransportURLPath: @"http://webtransport-ci.solomoexchange.com"];
 ```
 
+### Getting Asynchronous updates
+
+Override your deviceId to subscribe to correct events
+
+```[[ExchangeClient sharedClient] overrideDeviceId: @"your-solomo-deviceId"];```
+
+Make sure you are checked in to the location (The sdk will be taking care of this soon, just hard code it for now)
+
+```
+    [[ExchangeClient sharedClient] checkInToLocationWithLocationId:[[NSUUID alloc]initWithUUIDString:@"88888888-6666-4daa-84b4-aaae3f578bba" ] withUserId:@"" withCompletion:^(NSError *error) {
+        if(error){
+            NSLog(@"Oh no");
+        }
+    }];
+```
 ## Using SLMBLEClient
 To start using the SLMBLEClient, setup the client using your SOLOMO Client ids and ApplicationId. Must do this before you call it anywhere. It is recommended to do this in the AppDelegate startup.
 ```
