@@ -54,12 +54,23 @@ Override your deviceId to subscribe to correct events
 Make sure you are checked in to the location (The sdk will be taking care of this soon, just hard code it for now)
 
 ```
-    [[ExchangeClient sharedClient] checkInToLocationWithLocationId:[[NSUUID alloc]initWithUUIDString:@"88888888-6666-4daa-84b4-aaae3f578bba" ] withUserId:@"" withCompletion:^(NSError *error) {
+    [[ExchangeClient sharedClient] checkInToLocationWithLocationId:[[NSUUID alloc]initWithUUIDString:@"test-locationId" ] withUserId:@"" withCompletion:^(NSError *error) {
         if(error){
             NSLog(@"Oh no");
         }
     }];
 ```
+
+Implement ExchangeClientDelegate and add delegate to global exchangeClient. Then subscribe for the items you need.
+
+```
+ 
+        [[ExchangeClient sharedClient]  addDelegate:self];
+        [[ExchangeClient sharedClient] subscribeForLocationUpdates];
+        [[ExchangeClient sharedClient]  subscribeForContent];
+
+```
+
 ## Using SLMBLEClient
 To start using the SLMBLEClient, setup the client using your SOLOMO Client ids and ApplicationId. Must do this before you call it anywhere. It is recommended to do this in the AppDelegate startup.
 ```
