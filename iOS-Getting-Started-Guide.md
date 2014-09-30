@@ -36,6 +36,14 @@ You can then use the ExchangeClient to access SOLOMO Exchange Services. For exam
         }];
 ```
 
+To use a development environment
+
+```
+[[ExchangeClient sharedClient].context setExchangeServicesURLPath:@"https://engagement-ci.solomoexchange.com"];
+    [[ExchangeClient sharedClient].context setGeoServicesURLPath:@"https://geo-ci.solomoexchange.com"];
+    [[ExchangeClient sharedClient].context setIngestServicesURLPath:@"https://geo-ingest-ci.solomoexchange.com"];
+    [[ExchangeClient sharedClient].context setWebTransportURLPath: @"http://webtransport-ci.solomoexchange.com"];
+```
 
 ## Using SLMBLEClient
 To start using the SLMBLEClient, setup the client using your SOLOMO Client ids and ApplicationId. Must do this before you call it anywhere. It is recommended to do this in the AppDelegate startup.
@@ -53,5 +61,6 @@ To start using the SLMBLEClient, setup the client using your SOLOMO Client ids a
 You can then add delegates to listen to the callbacks.
 
 ```[SLMBLEClient sharedClient] addDelegate: self];```
+
 
 ###Implementing the SLMBLEClientDelegate
