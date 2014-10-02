@@ -15,7 +15,7 @@ Initial release.
 
 ## Using ExchangeClient
 
-To start using the ExchangeClient, setup the client using your SOLOMO Client Ids and ApplicationId. Must do this before you call it anywhere. It is recommended to do this in the AppDelegate startup.
+To start using the ExchangeClient, setup the client using your SOLOMO Client Ids and ApplicationId. You must do this before you call it anywhere. It is recommended to do this in the AppDelegate startup.
 ```
 - (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions
 {
