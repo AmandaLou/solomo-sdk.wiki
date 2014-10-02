@@ -7,10 +7,10 @@ Initial release.
 
 * Exchange Sdk depends upon Signlar. Install this dependency into your project: [SignalR-ObjC](https://github.com/DyKnow/SignalR-ObjC)
 * Add our framework to your project.
-* Get your SOLOMO Ids:
-** SOLOMO ApplicationId
-** SOLOMO Client Id 
-** SOLOMO Client Secret
+* Get your SOLOMO IDs:
+ * SOLOMO Application ID
+ * SOLOMO Client ID
+ * SOLOMO Client Secret
 
 ## Using ExchangeClient
 
@@ -39,9 +39,7 @@ You can then use the ExchangeClient to access SOLOMO Exchange Services. For exam
         }];
 ```
 
-
 ### Receiving Asynchronous Updates
-
 
 Make sure the client has permissioned your location to receive data. If this is not done, you will not receive content or location updates via the ExchangeClientDelegate methods. 
 ```
@@ -98,7 +96,6 @@ You can then add delegates to listen to the callbacks.
 
 ```[SLMBLEClient sharedClient] addDelegate: self];```
 
-
 ###Implementing the SLMBLEClientDelegate
 
 Add the delegate to the class you want to receive data.
@@ -141,14 +138,12 @@ Implement the delegate methods.
     }
 }
 
-
 - (void) didEnterNewClosestRegion :(SLMBLERegion*) region
 {
      NSLog(@"Entered new closest region: %@",region.displayName);
 }
 - (void) didRangeBeacons:(NSArray *)beacons
 {
-    NSLog(@"ranged beacons: %lu",(unsigned long)beacons.count);
-    
+    NSLog(@"ranged beacons: %lu",(unsigned long)beacons.count);  
 }
 ```
