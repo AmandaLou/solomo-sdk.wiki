@@ -147,3 +147,6 @@ Implement the delegate methods.
     NSLog(@"ranged beacons: %lu",(unsigned long)beacons.count);  
 }
 ```
+
+#Notes
+* Running in the background:
