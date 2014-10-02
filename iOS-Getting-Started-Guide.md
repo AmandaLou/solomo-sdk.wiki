@@ -76,27 +76,14 @@ Implement the delegate methods.
 
 ```
 -(void)didRecieveLocationUpdate:(SLMLocationUpdate *)locationUpdate{
-    [_tableData insertObject:locationUpdate atIndex:0];
-    [_tableView reloadData];
-    
+    //Consume the location update
+    NSLog(@"My updated location is: (%f,%f)",locationUpdate.x,locationUpdate.y);
 }
 
 -(void)didRecieveContent:(NSArray *)content{
-    
-    ContentViewController *contentViewController = [[ContentViewController alloc]initWithNibName:NSStringFromClass([ContentViewController class]) bundle:nil];
-    
-    
-    //UIView *contentView = contentViewController.view;
-    
-    CGRect frame = contentViewController.view.frame;
-    frame.origin.x = 60.0f;
-    frame.origin.y = 270.0f;
-    
-    contentViewController.view.frame = frame;
-    
-    [self.view addSubview:contentViewController.view];
-    [contentViewController setupView:content[0]];
-
+    //Consume the content
+    SLMContent *firstContentItem = content[0];
+    NSLog(@"I've got new content! %@",firstContentItem.name);
 }
 ```
 
@@ -105,7 +92,7 @@ To start using the SLMBLEClient, setup the client using your SOLOMO Client ids a
 ```
 - (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions
 {
-    [SLMBLEClient setupWithClientId:@"7fd74017" andClientSecret:@"39b102d432d9e456dfb5bbc9db750237" andApplicationId:@"878ddce4-b688-48e1-83eb-0af682bc2569"];
+    [SLMBLEClient setupWithClientId:@"your-solomo-client-id" andClientSecret:@"your-solomo-client-secret" andApplicationId:@"your-solomo-applicationId"];
         
     //set your error level
     [SLMBLEClient setLogLevel:SLM_LOGLEVEL_ERROR];
