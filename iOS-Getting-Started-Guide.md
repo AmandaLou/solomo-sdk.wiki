@@ -150,7 +150,8 @@ Implement the delegate methods.
 
 # Running in the background
 We are still under testing and this is continuing to evolve with each apple update. The following is what we are finding now.
-Callbacks are triggered when leaving or entering a beacon region. We are not recieving incremental ble updates when the app is in the background. 
-* If the client has moved enough to trigger this callback, our app is given a time slot. We will then call the appropriate callbacks on SLMBLEClientDelegate. You are not given much time in the background, so it is recomended you check the application state and do a minimal amount of work in this case.
+
+Callbacks are triggered when leaving or entering a beacon region. We are not receiving incremental ble updates when the app is in the background. 
+* If the client has moved enough to trigger this callback, our app is given a time slot. We will then call the appropriate callbacks on SLMBLEClientDelegate. You are not given much time in the background, so it is recommended you check the application state and do a minimal amount of work in this case.
   * This time slice is not given immediately. We have seen it take up to 15 minutes to take effect. 
 
