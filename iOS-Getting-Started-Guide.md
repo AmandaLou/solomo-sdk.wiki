@@ -11,7 +11,7 @@ Weird SOLOMO App setup...
 
 ## Using ExchangeClient
 
-To start using the ExchangeClient, setup the client using your SOLOMO Client ids and ApplicationId. Must do this before you call it anywhere. It is recommended to do this in the AppDelegate startup.
+To start using the ExchangeClient, setup the client using your SOLOMO Client Ids and ApplicationId. Must do this before you call it anywhere. It is recommended to do this in the AppDelegate startup.
 ```
 - (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions
 {
@@ -36,25 +36,13 @@ You can then use the ExchangeClient to access SOLOMO Exchange Services. For exam
         }];
 ```
 
-To use a development environment
-
-```
-[[ExchangeClient sharedClient].context setExchangeServicesURLPath:@"https://engagement-ci.solomoexchange.com"];
-    [[ExchangeClient sharedClient].context setGeoServicesURLPath:@"https://geo-ci.solomoexchange.com"];
-    [[ExchangeClient sharedClient].context setIngestServicesURLPath:@"https://geo-ingest-ci.solomoexchange.com"];
-    [[ExchangeClient sharedClient].context setWebTransportURLPath: @"http://webtransport-ci.solomoexchange.com"];
-```
 
 ### Getting Asynchronous updates
 
-Override your deviceId to subscribe to correct events
 
-```[[ExchangeClient sharedClient] overrideDeviceId: @"your-solomo-deviceId"];```
-
-Make sure you are checked in to the location (The sdk will be taking care of this soon, just hard code it for now)
-
+Make sure the client has permissioned your location to receive data. If this is not done, you will not receive content or location updates via the ExchangeClientDelegate methods. 
 ```
-    [[ExchangeClient sharedClient] checkInToLocationWithLocationId:[[NSUUID alloc]initWithUUIDString:@"test-locationId" ] withUserId:@"" withCompletion:^(NSError *error) {
+    [[ExchangeClient sharedClient] askForPermissionWithLocationId:[[NSUUID alloc]initWithUUIDString:@"your-locationId" ] withUserId:@"optional-user-id" withCompletion:^(NSError *error) {
         if(error){
             NSLog(@"Oh no");
         }
@@ -70,6 +58,9 @@ Implement ExchangeClientDelegate and add delegate to global exchangeClient. Then
         [[ExchangeClient sharedClient]  subscribeForContent];
 
 ```
+#### Implementing ExchangeClientDelegate
+
+
 
 ## Using SLMBLEClient
 To start using the SLMBLEClient, setup the client using your SOLOMO Client ids and ApplicationId. Must do this before you call it anywhere. It is recommended to do this in the AppDelegate startup.
