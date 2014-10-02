@@ -52,7 +52,6 @@ Make sure the client has permissioned your location to receive data. If this is 
 Implement ExchangeClientDelegate and add delegate to global exchangeClient. Then subscribe for the items you need.
 
 ```
- 
         [[ExchangeClient sharedClient]  addDelegate:self];
         [[ExchangeClient sharedClient] subscribeForLocationUpdates];
         [[ExchangeClient sharedClient]  subscribeForContent];
@@ -67,9 +66,9 @@ Add the delegate to the class you want to receive data.
 Add the class to the global ExchangeClient. And subscribe for the update you want to receive.
 
 ```
-[[ExchangeClient sharedClient]  addDelegate:self];
-        [[ExchangeClient sharedClient] subscribeForLocationUpdates];
-        [[ExchangeClient sharedClient]  subscribeForContent];
+    [[ExchangeClient sharedClient]  addDelegate:self];
+    [[ExchangeClient sharedClient] subscribeForLocationUpdates];
+    [[ExchangeClient sharedClient]  subscribeForContent];
 ```
 
 Implement the delegate methods.
