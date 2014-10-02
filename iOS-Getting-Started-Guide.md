@@ -49,14 +49,6 @@ Make sure the client has permissioned your location to receive data. If this is 
     }];
 ```
 
-Implement ExchangeClientDelegate and add delegate to global exchangeClient. Then subscribe for the items you need.
-
-```
-        [[ExchangeClient sharedClient]  addDelegate:self];
-        [[ExchangeClient sharedClient] subscribeForLocationUpdates];
-        [[ExchangeClient sharedClient]  subscribeForContent];
-
-```
 #### Implementing ExchangeClientDelegate
 
 Add the delegate to the class you want to receive data.
@@ -105,3 +97,55 @@ You can then add delegates to listen to the callbacks.
 
 
 ###Implementing the SLMBLEClientDelegate
+
+Add the delegate to the class you want to receive data.
+
+```@interface MyViewController : UIViewController<SLMBLEClientDelegate>```
+
+Add the class to the global SLMBLEClient. Start scanning for BleBeacons.
+
+```
+    [[SLMBLEClient sharedClient] addDelegate:self];
+    //start scanning
+    [_bleClient startRangingWithBLERegions:bleRegions];
+```
+
+Implement the delegate methods.
+
+```
+- (void) didExitRegion :(SLMBLERegion*) region
+{
+    NSLog(@"Exited region: %@",region.displayName);
+}
+
+- (void) didEnterLocation :(NSUUID*) locationId
+{
+    if([[UIApplication sharedApplication] applicationState] != UIApplicationStateActive){
+        //trigger notification
+        UILocalNotification *notification = [[UILocalNotification alloc]init];
+        notification.repeatInterval = NSDayCalendarUnit;
+        [notification setAlertBody:[[NSString alloc]initWithFormat: @"Entered location: %@",locationId.UUIDString]];
+        [notification setFireDate:[NSDate dateWithTimeIntervalSinceNow:1]];
+        [notification setTimeZone:[NSTimeZone  defaultTimeZone]];
+        notification.soundName = UILocalNotificationDefaultSoundName;
+
+        [[UIApplication sharedApplication] scheduleLocalNotification:notification];
+        
+    }else{
+    UIAlertView *alert = [[UIAlertView alloc] initWithTitle:@"entered location" message:locationId.UUIDString delegate:nil cancelButtonTitle:@"OK" otherButtonTitles: nil];
+    
+    [alert show];
+    }
+}
+
+
+- (void) didEnterNewClosestRegion :(SLMBLERegion*) region
+{
+     NSLog(@"Entered new closest region: %@",region.displayName);
+}
+- (void) didRangeBeacons:(NSArray *)beacons
+{
+    NSLog(@"ranged beacons: %lu",(unsigned long)beacons.count);
+    
+}
+```
