@@ -37,7 +37,7 @@ You can then use the ExchangeClient to access SOLOMO Exchange Services. For exam
 ```
 
 
-### Getting Asynchronous updates
+### Receiving Asynchronous Updates
 
 
 Make sure the client has permissioned your location to receive data. If this is not done, you will not receive content or location updates via the ExchangeClientDelegate methods. 
@@ -60,7 +60,45 @@ Implement ExchangeClientDelegate and add delegate to global exchangeClient. Then
 ```
 #### Implementing ExchangeClientDelegate
 
+Add the delegate to the class you want to receive data.
 
+```@interface MyViewController : UIViewController<ExchangeClientDelegate>```
+
+Add the class to the global ExchangeClient. And subscribe for the update you want to receive.
+
+```
+[[ExchangeClient sharedClient]  addDelegate:self];
+        [[ExchangeClient sharedClient] subscribeForLocationUpdates];
+        [[ExchangeClient sharedClient]  subscribeForContent];
+```
+
+Implement the delegate methods.
+
+```
+-(void)didRecieveLocationUpdate:(SLMLocationUpdate *)locationUpdate{
+    [_tableData insertObject:locationUpdate atIndex:0];
+    [_tableView reloadData];
+    
+}
+
+-(void)didRecieveContent:(NSArray *)content{
+    
+    ContentViewController *contentViewController = [[ContentViewController alloc]initWithNibName:NSStringFromClass([ContentViewController class]) bundle:nil];
+    
+    
+    //UIView *contentView = contentViewController.view;
+    
+    CGRect frame = contentViewController.view.frame;
+    frame.origin.x = 60.0f;
+    frame.origin.y = 270.0f;
+    
+    contentViewController.view.frame = frame;
+    
+    [self.view addSubview:contentViewController.view];
+    [contentViewController setupView:content[0]];
+
+}
+```
 
 ## Using SLMBLEClient
 To start using the SLMBLEClient, setup the client using your SOLOMO Client ids and ApplicationId. Must do this before you call it anywhere. It is recommended to do this in the AppDelegate startup.
