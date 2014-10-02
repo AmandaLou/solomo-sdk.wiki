@@ -11,6 +11,7 @@ Initial release.
  * SOLOMO Application ID
  * SOLOMO Client ID
  * SOLOMO Client Secret
+* Take a look at the [sdk documentation](exchangesdk.azurewebsites.net).
 
 ## Using ExchangeClient
 
