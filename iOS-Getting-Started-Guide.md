@@ -57,7 +57,7 @@ Add the delegate to the class you want to receive data.
 
 ```@interface MyViewController : UIViewController<ExchangeClientDelegate>```
 
-Add the class to the global ExchangeClient. And subscribe for the update you want to receive.
+Add the class to the global ExchangeClient and subscribe for the updates you want to receive.
 
 ```
     [[ExchangeClient sharedClient]  addDelegate:self];
@@ -103,7 +103,7 @@ Add the delegate to the class you want to receive data.
 
 ```@interface MyViewController : UIViewController<SLMBLEClientDelegate>```
 
-Add the class to the global SLMBLEClient. Start scanning for BleBeacons.
+Add the class to the global SLMBLEClient and start scanning for BleBeacons.
 
 ```
     [[SLMBLEClient sharedClient] addDelegate:self];
