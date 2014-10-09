@@ -25,9 +25,9 @@ It provides methods to retrieve
 
 as defined in Exchange. 
 
-You would also use it to post 
-* device check-in information and
-* content analytics (content delivered / viewed) 
+You would also use it to 
+* initiate a device check-in and
+* post content analytics (content delivered / viewed) 
 
 to Exchange. 
 
