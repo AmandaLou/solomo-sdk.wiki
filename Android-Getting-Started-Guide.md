@@ -125,6 +125,9 @@ You would use the ExchangeClient in similar fashion to retrieve
 See the SDK documentation including the JavaDoc for a complete list of data that can be retrieved using the ExchangeClient. It also lists the parameters that need to be specified when calling the different methods.  
 You also use the ExchangeClient to check-in a device to a location and to indicate when content items have been delivered or viewed. 
 
+### Use ExchangeClient to retrieve content pushes
+
+    
 
 ## BleClient  
 
