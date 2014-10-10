@@ -175,8 +175,14 @@ public void onLocationUpdate(final LocationUpdate locationUpdate) {
 
 ### Use ExchangeClient to ask a user to check-in to a location 
 
-If BLE scanning is enabled, the SDK will automatically prompt the user to check into that location. If the user allows, BLE events, content and location update delivery is enabled.    
+If BLE scanning is enabled, the SDK will automatically prompt the user to check into a new location that is being detected in the SDK. If the user allows, BLE events, content and location update delivery will be enabled.  
+If you would like to initiate that check-in prompt, you can call the method askToCheckIn on the ExchangeClient providing the ID for the location to check in. For example:
+```
+exchangeClient.askToCheckIn(getApplicationContext(), locationUUID, "");
+```       
 
+    
+  
 
 
 ## BleClient  
