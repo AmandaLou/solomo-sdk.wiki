@@ -133,7 +133,7 @@ The method call on the ExchangeClient is called registerForContentDelivery:
 ```
 exchangeClient.registerForContentDelivery(this);
 ```
-The callback needs to implement the ContentDeliveryEventHandler interface and implement the onContentDelivered method: 
+The callback needs to implement the ContentDeliveryEventHandler interface and meaning the onContentDelivered method: 
 ```
 public interface ContentDeliveryEventHandler {
     void onContentDelivered(List<Content> contentList);
