@@ -133,7 +133,12 @@ The method call on the ExchangeClient is called registerForContentDelivery:
 ```
 exchangeClient.registerForContentDelivery(this);
 ```
-
+The callback needs to implement the ContentDeliveryEventHandler interface and implement the onContentDelivered method: 
+```
+public interface ContentDeliveryEventHandler {
+    void onContentDelivered(List<Content> contentList);
+}
+```
     
 
 ## BleClient  
