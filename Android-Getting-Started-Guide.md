@@ -130,9 +130,9 @@ You also use the ExchangeClient to check-in a device to a location and to indica
 Content can be pushed to your application through the SDK automatically. This could happen when the device enters a BLE or WiFi defined region and there is content setup for that region in Exchange. 
 To use this feature, you simply register a callback with the ExchangeClient which will be called every time content is delivered. The callback will receive a list of content items. 
 The method call on the ExchangeClient is called registerForContentDelivery: 
-...
+```
 exchangeClient.registerForContentDelivery(this);
-...
+```
 
     
 
