@@ -5,7 +5,7 @@ For more details please see the sample application that comes with the SDK.
 
 ## Change log
 
-### Release 1.0 (09/19/2014)
+### Release 1.0 (10/10/2014)
 Initial release. 
 
 ## Setup
