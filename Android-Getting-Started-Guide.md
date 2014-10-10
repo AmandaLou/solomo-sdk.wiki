@@ -139,6 +139,15 @@ public interface ContentDeliveryEventHandler {
     void onContentDelivered(List<Content> contentList);
 }
 ```
+For example like this 
+```
+@Override
+public void onContentDelivered(final List<Content> contentList) {
+   if (contentList != null && contentList.size() > 0) {
+     // Do something with the content
+   }
+}
+```
     
 
 ## BleClient  
