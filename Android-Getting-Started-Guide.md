@@ -148,7 +148,30 @@ public void onContentDelivered(final List<Content> contentList) {
    }
 }
 ```
-    
+
+### Use ExchangeClient to register for location update pushes
+
+Location updates can be pushed to your application from Exchange through the SDK. You might want to use that to display your current location on a map. 
+To use this feature, you simply register a callback with the ExchangeClient which will be called every time a new location update is available.  
+The method call on the ExchangeClient is called registerForLocationUpdates: 
+```
+exchangeClient.registerForLocationUpdates(this);
+```
+The callback needs to implement the LocationUpdateEventHandler interface and meaning the onLocationUpdate method: 
+```
+public interface ContentDeliveryEventHandler {
+    void onLocationUpdate(LocationUpdate locationUpdate);
+}
+```
+For example like this 
+```
+@Override
+public void onLocationUpdate(final LocationUpdate locationUpdate) {
+    if (locationUpdate != null) {
+     // Do something with the location update
+   }
+}
+```    
 
 ## BleClient  
 
