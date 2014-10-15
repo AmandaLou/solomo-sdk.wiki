@@ -5,8 +5,8 @@ Initial release.
 
 # Getting Started
 
-* The Exchange Sdk depends upon Signlar. Install this dependency into your project: [SignalR-ObjC](https://github.com/DyKnow/SignalR-ObjC)
-* Add our framework to your project.
+* The Exchange Sdk depends upon Signlar. Install this dependency into your project: [SignalR-ObjC - feature-2.0.0.beta1](https://github.com/DyKnow/SignalR-ObjC/tree/feature-2.0.0.beta1)
+* Add our framework to your project. Download the .framework file from <link>.
 * Get your SOLOMO IDs:
  * SOLOMO Application ID
  * SOLOMO Client ID
