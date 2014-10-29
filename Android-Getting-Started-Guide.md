@@ -235,6 +235,18 @@ mBleClient.setToBackgroundMode();
 mBleClient.setToForegroundMode();
 ``` 
 
+## Debugging issues
+
+By default, the SDK writes very limited log entries. In order to troubleshoot issues you might consider setting parts of the SDK into debug mode. That will result in detailed log entries being written as well as showing some critical alerts (so only do this for testing / troubleshooting). Here are the three debugging flags that can be set on the SdkContext:
+
+```
+sdkContext.setDebugExchangeClient(true);
+sdkContext.setDebugBleService(true);
+sdkContext.setDebugBleScanning(false);
+```
+
+  
+
 ## Sample app
 
 The sample app that is part of the SDK and is a sample implementation of the following high level functionality:
