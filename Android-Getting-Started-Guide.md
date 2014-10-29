@@ -245,12 +245,17 @@ sdkContext.setDebugBleService(true);
 sdkContext.setDebugBleScanning(false);
 ```
 
+DebugExchangeClient includes all the communication with Exchange. 
+DebugBleService consists of the business layer that SOLOMO developed on top of the core BLE scanning functionality.  
+DebugBleScanning is the core BLE scanning functionality.  
+
+
 These flags can also be changed dynamically by using the ExchangeClient: 
 
 ```
-exchangeClient.setDebugBleScanning(false);
-exchangeClient.setDebugBleService(true);
 exchangeClient.setDebugExchangeClient(true);
+exchangeClient.setDebugBleService(true);
+exchangeClient.setDebugBleScanning(false);
 ```
   
 
