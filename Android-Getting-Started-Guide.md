@@ -20,6 +20,10 @@ Add these dependencies to you Android project:
 * org.codehaus.jackson:jackson-core-asl:1.9.13   
 * joda-time:joda-time:2.3
 
+Get your SOLOMO IDs:
+ * SOLOMO Application ID
+ * SOLOMO Client ID
+ * SOLOMO Client Secret
 
 ## SdkContext
 
