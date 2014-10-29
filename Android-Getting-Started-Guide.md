@@ -245,6 +245,7 @@ The sample app that is part of the SDK and is a sample implementation of the fol
 * If  the scan detail activity is open, location entry, new closest regions and ranged beacons are handled and displayed by the activity. No notifications are shown. 
 * If the app goes into the background, background scanning is activated (the user will receive notifications if events happen). 
 * If app gets swiped closed or forced closed (via Application Manager), all scanning stops.
+* Content and location update delivery happens automatically in the form of toasts. To check out the functionality of subscribing and unsubscribing see the web transport activity. 
 
   
 ## More information
