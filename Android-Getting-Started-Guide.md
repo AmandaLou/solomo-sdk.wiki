@@ -244,8 +244,7 @@ The sample app that is part of the SDK and is a sample implementation of the fol
 * Selecting a notification opens the main activity of the application.
 * If  the scan detail activity is open, location entry, new closest regions and ranged beacons are handled and displayed by the activity. No notifications are shown. 
 * If the app goes into the background, background scanning is activated (the user will receive notifications if events happen). 
-* If app gets swiped closed, scanning and notifications continue (since we keep scanning in the background). 
-* If the app gets forced closed (via Application Manager), all scanning stops.
+* If app gets swiped closed or forced closed (via Application Manager), all scanning stops.
 
   
 ## More information
