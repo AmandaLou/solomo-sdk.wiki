@@ -245,6 +245,13 @@ sdkContext.setDebugBleService(true);
 sdkContext.setDebugBleScanning(false);
 ```
 
+These flags can also be changed dynamically by using the ExchangeClient: 
+
+```
+exchangeClient.setDebugBleScanning(false);
+exchangeClient.setDebugBleService(true);
+exchangeClient.setDebugExchangeClient(true);
+```
   
 
 ## Sample app
