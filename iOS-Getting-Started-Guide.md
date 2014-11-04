@@ -13,6 +13,16 @@ Initial release.
  * SOLOMO Client Secret
 * Take a look at the [sdk documentation](http://exchangesdk.azurewebsites.net).
 
+##Project Settings
+In you .plist file you need to add: 
+Required background modes: 
+    App shares data using CoreBluetooth 
+    App registers for location updates.
+
+In iOS 8 and above you need:
+NSLocationAlwaysUsageDescription 
+NSLocationWhenInUseUsageDescription.
+
 ## Using ExchangeClient
 
 To start using the ExchangeClient, setup the client using your SOLOMO Client Ids and ApplicationId. You must do this before you call it anywhere. It is recommended to do this in the AppDelegate startup.
@@ -44,7 +54,7 @@ You can then use the ExchangeClient to access SOLOMO Exchange Services. For exam
 
 Make sure the client has permissioned your location to receive data. If this is not done, you will not receive content or location updates via the ExchangeClientDelegate methods. 
 ```
-    [[ExchangeClient sharedClient] askForPermissionWithLocationId:[[NSUUID alloc]initWithUUIDString:@"your-locationId" ] withUserId:@"optional-user-id" withCompletion:^(NSError *error) {
+    [[ExchangeClient sharedClient] askForPermissionWithLocationId:[[NSUUID alloc]initWithUUIDString:@"your-locationId" ] withUserId:@"optional-user-id" withCompletion:^(BOOL allowed, int state, NSError *error) {
         if(error){
             NSLog(@"Oh no");
         }
@@ -92,7 +102,11 @@ To start using the SLMBLEClient, setup the client using your SOLOMO Client ids a
 
 ...your app code
 ```
-
+In iOS 8 and above you need to request access to run ble in the background. Call the following after the setup of your SLMBLEClient.
+```
+[[SLMBLEClient sharedClient] locationManagerRequestAlwaysAuthorization];
+[[SLMBLEClient sharedClient] locationManagerRequestWhenInUseAuthorization];
+```
 You can then add delegates to listen to the callbacks.
 
 ```[SLMBLEClient sharedClient] addDelegate: self];```
