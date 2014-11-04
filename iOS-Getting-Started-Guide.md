@@ -14,14 +14,16 @@ Initial release.
 * Take a look at the [sdk documentation](http://exchangesdk.azurewebsites.net).
 
 ##Project Settings
-In you .plist file you need to add: 
-Required background modes: 
-    App shares data using CoreBluetooth 
-    App registers for location updates.
 
-In iOS 8 and above you need:
-NSLocationAlwaysUsageDescription 
-NSLocationWhenInUseUsageDescription.
+In your .plist file you need to add: 
+
+Required background modes:
+- App shares data using CoreBluetooth  
+- App registers for location updates.  
+
+In iOS 8 and above you need:  
+NSLocationAlwaysUsageDescription   
+NSLocationWhenInUseUsageDescription   
 
 ## Using ExchangeClient
 
