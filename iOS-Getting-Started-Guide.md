@@ -91,7 +91,22 @@ Implement the delegate methods.
     NSLog(@"I've got new content! %@",firstContentItem.name);
 }
 ```
+###Content Consumption
 
+To record metrics on content delivered to your app and content consumed on your app, call the following methods with your content item.
+
+```
+//after content is delivered
+    [[ExchangeClient sharedClient]contentDeliveredWithContent:contentItem withLocationId: myCurrentLocationId withCompletion:^(NSError *error) {
+       
+    }];
+
+//after content is interacted with
+    [[ExchangeClient sharedClient]contentViewedWithContent:contentItem withLocationId:withLocationId: myCurrentLocationId withCompletion:^(NSError *error) {
+        NSLog(@"Content successfully delivered to App, so we  !");
+    }];
+
+```
 ## Using SLMBLEClient
 To start using the SLMBLEClient, setup the client using your SOLOMO Client ids and ApplicationId. Must do this before you call it anywhere. It is recommended to do this in the AppDelegate startup.
 ```
