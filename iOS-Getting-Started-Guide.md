@@ -54,12 +54,10 @@ You can then use the ExchangeClient to access SOLOMO Exchange Services. For exam
 
 ### Receiving Asynchronous Updates
 
-Make sure the client has permissioned your location to receive data. If this is not done, you will not receive content or location updates via the ExchangeClientDelegate methods. 
+Make sure the client has given permission to your location to receive data. If this is not done, you will not receive content or location updates via the ExchangeClientDelegate methods. If you are using iBeacons, this will be called automatically when the device is in proximity of one. If you are using a different location system, you need to manually ask permission.
 ```
     [[ExchangeClient sharedClient] askForPermissionWithLocationId:[[NSUUID alloc]initWithUUIDString:@"your-locationId" ] withUserId:@"optional-user-id" withCompletion:^(BOOL allowed, int state, NSError *error) {
-        if(error){
-            NSLog(@"Oh no");
-        }
+        //state 0, means still trying to validate deviceId, will be called again, until state is 1
     }];
 ```
 
@@ -98,13 +96,13 @@ To record metrics on content delivered to your app and content consumed on your 
 ```
 //after content is delivered
     [[ExchangeClient sharedClient]contentDeliveredWithContent:contentItem withLocationId: myCurrentLocationId withCompletion:^(NSError *error) {
-       
+       NSLog(@"Marked impression for delivered content!");
     }];
 
 //after content is interacted with
-    [[ExchangeClient sharedClient]contentViewedWithContent:contentItem withLocationId:withLocationId: myCurrentLocationId withCompletion:^(NSError *error) {
-        NSLog(@"Content successfully delivered to App, so we  !");
-    }];
+[[ExchangeClient sharedClient]contentViewedWithContent:_currentContentItem withLocationId:myCurrentLocationId withCompletion:^(NSError *error) {
+            NSLog(@"Click recorded!");
+        }];
 
 ```
 ## Using SLMBLEClient
@@ -184,4 +182,3 @@ Implement the delegate methods.
 We are still under testing and this is continuing to evolve with each iOS update. The following is what we are finding now:
 
 Callbacks are triggered when leaving or entering a beacon region. We are not receiving incremental ble updates when the app is in the background. If the client has moved enough to trigger this callback, our app is given background time to react(This time slice is not given immediately. We have seen it take up to 15 minutes to take effect.). We will then call the appropriate callbacks on SLMBLEClientDelegate. You are not given much time in the background, so it is recommended you check the application state and do a minimal amount of work in this case. 
-
