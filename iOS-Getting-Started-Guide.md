@@ -6,12 +6,11 @@ Initial release.
 # Getting Started
 
 * The Exchange Sdk depends upon Signlar. Install this dependency into your project: [SignalR-ObjC - feature-2.0.0.beta1](https://github.com/DyKnow/SignalR-ObjC/tree/feature-2.0.0.beta1)
-* Add our framework to your project. Download the .framework file from <link>.
+* Add our framework to your project by downloading the .framework files.
 * Get your SOLOMO IDs:
  * SOLOMO Application ID
  * SOLOMO Client ID
  * SOLOMO Client Secret
-* Take a look at the [sdk documentation](http://exchangesdk.azurewebsites.net).
 
 ##Project Settings
 
@@ -54,10 +53,10 @@ You can then use the ExchangeClient to access SOLOMO Exchange Services. For exam
 
 ### Receiving Asynchronous Updates
 
-Make sure the client has given permission to your location to receive data. If this is not done, you will not receive content or location updates via the ExchangeClientDelegate methods. If you are using iBeacons, this will be called automatically when the device is in proximity of one. If you are using a different location system, you need to manually ask permission.
+Make sure the client has given permission to your location to receive data. If this is not done, you will not receive content or location updates via the ExchangeClientDelegate methods. If you are using iBeacons, this will be called automatically when the device is in proximity of one. If you are using a different location system, you need to manually request permission.
 ```
     [[ExchangeClient sharedClient] askForPermissionWithLocationId:[[NSUUID alloc]initWithUUIDString:@"your-locationId" ] withUserId:@"optional-user-id" withCompletion:^(BOOL allowed, int state, NSError *error) {
-        //state 0, means still trying to validate deviceId, will be called again, until state is 1
+        //state 0, means still trying to validate deviceId, will be called again until state is 1
     }];
 ```
 
@@ -101,7 +100,7 @@ To record metrics on content delivered to your app and content consumed on your 
 
 //after content is interacted with
 [[ExchangeClient sharedClient]contentViewedWithContent:_currentContentItem withLocationId:myCurrentLocationId withCompletion:^(NSError *error) {
-            NSLog(@"Click recorded!");
+            NSLog(@"Content click recorded!");
         }];
 
 ```
