@@ -153,7 +153,27 @@ If you would like to initiate that check-in prompt, you can call the method askT
 exchangeClient.askToCheckIn(getApplicationContext(), locationUUID, "");
 ```       
 
-    
+### Use ExchangeClient to record content consumption metrics 
+
+To record metrics on content delivered to your app and content consumed in your app, call the following methods with your content item.
+
+```
+//after content is delivered
+WhitelabelApplication.getExchangeClient().contentViewed(offer, currentLocationId, new ExchangeClientResultCallback() {
+    @Override
+    public void handleResponse(ExchangeClientResponse response) {
+        //Don't need to do anything with it at this point
+    }
+});
+
+//after content is interacted with
+WhitelabelApplication.getExchangeClient().contentViewed(offer, currentLocationId, new ExchangeClientResultCallback() {
+    @Override
+    public void handleResponse(ExchangeClientResponse response) {
+        //Do something if needed
+    }
+});
+```    
   
 
 
