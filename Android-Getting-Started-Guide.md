@@ -159,11 +159,11 @@ To record metrics on content delivered to your app and content consumed in your 
 
 ```
 //after content is delivered
-WhitelabelApplication.getExchangeClient().contentViewed(offer, currentLocationId, new ExchangeClientResultCallback() {
-    @Override
-    public void handleResponse(ExchangeClientResponse response) {
-        //Do something if needed
-    }
+WhitelabelApplication.getExchangeClient().contentDelivered(newOffer, currentLocationId, new ExchangeClientResultCallback() {
+   @Override
+   public void handleResponse(ExchangeClientResponse response) {
+        //Don't need to do anything with it at this point
+   }
 });
 
 //after content is interacted with
