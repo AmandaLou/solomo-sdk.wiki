@@ -272,11 +272,13 @@ By default, the SDK writes very limited log entries. In order to troubleshoot is
 sdkContext.setDebugExchangeClient(true);
 sdkContext.setDebugBleService(true);
 sdkContext.setDebugBleScanning(false);
+sdkContext.setDebugWebTransport(true);
 ```
 
-DebugExchangeClient includes all the communication with Exchange. 
+DebugExchangeClient includes all the communication with Exchange.  
 DebugBleService consists of the business layer that SOLOMO developed on top of the core BLE scanning functionality.  
 DebugBleScanning is the core BLE scanning functionality.  
+DebugWebTransport consists of the communication with our real time content push layer.   
 
 
 These flags can also be changed dynamically by using the ExchangeClient: 
@@ -285,6 +287,7 @@ These flags can also be changed dynamically by using the ExchangeClient:
 exchangeClient.setDebugExchangeClient(true);
 exchangeClient.setDebugBleService(true);
 exchangeClient.setDebugBleScanning(false);
+exchangeClient.setDebugWebTransport(true);
 ```
   
 
