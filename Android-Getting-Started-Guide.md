@@ -17,7 +17,7 @@ Initial release.
 
 The preferred way of using the SDK is integrating it as an Android Library into an Android Studio project that uses Gradle. Please contact us for instructions and JAR files needed if you are still using Eclipse.   
 
-Add the solomo-exchange-sdk-1.0.aar and android-ibeacon-library-1.0.aar files (Android Library Projects) to your Android project.
+Add the solomo-exchange-sdk-1.1.aar and android-ibeacon-library-1.1.aar files (Android Library Projects) to your Android project.
 
 Add these dependencies to you Android project:  
 * org.springframework.android:spring-android-rest-template:1.0.1.RELEASE   
@@ -41,8 +41,8 @@ SampleApplication.sdkContext = new SdkContext();
 sdkContext.setxClientId("117d5axx");
 sdkContext.setxClientSecret("d635670b3f57017f68969620d8060000");
 sdkContext.setAppId(UUID.fromString("878ddce4-b688-48e1-83eb-0af682bc2569")); 
-sdkContext.setSendClosestRegionProximityUpdate(false);
-sdkContext.setSendRangedBeaconsProximityUpdates(true);
+sdkContext.setSendClosestRegionProximityUpdate(true);
+sdkContext.setSendRangedBeaconsProximityUpdates(false);
 ```
 
 
