@@ -1,7 +1,7 @@
 # Change log
 
 ### Release 1.1 (01/26/2015)
-Added custom proximity.  
+Added support for custom BLE Proximity ranges.  
 Added heartbeat.  
 Added global region exit. 
 
