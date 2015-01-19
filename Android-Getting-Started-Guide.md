@@ -5,6 +5,11 @@ For more details please see the sample application that comes with the SDK.
 
 ## Change log
 
+### Release 1.1 (01/26/2015)
+Added custom proximity.  
+Added heartbeat.  
+Added global region exit. 
+
 ### Release 1.0 (10/30/2014)
 Initial release. 
 
