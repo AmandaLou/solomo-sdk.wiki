@@ -225,7 +225,7 @@ void onRangedBeacons(List<BleBeacon> rangedBeacons)
 
 onLocationEntered provides the location ID of the location that was newly entered. This is triggered only once per location.
 
-onNewClosestRegion provides a BleNewClosestRegionEvent which contains the region and beacon of the newly closest region. This is only triggered if a new closest region was entered and the proximity requirement (Immediate | Near | Far) for the beacon was met. 
+onNewClosestRegion provides a BleNewClosestRegionEvent which contains the region and beacon of the newly closest region. This is only triggered if a new closest region was entered and the proximity requirement (Immediate | Near | Far | Custom) for the beacon was met. If a beacon is setup with a "Custom" proximity, the accuracy setting needs to match meaning that the device needs to be at least as close to the beacon as specified in the accuracy setting of the beacon during setup.  
 
 onRangedBeacons provides a list of beacons that were detected during the last ranging period. The list is ordered by accuracy. This is triggered after each scanning period has been completed.  
 
