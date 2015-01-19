@@ -1,5 +1,9 @@
 # Change log
 
+### Release 1.0 (01/26/2015)
+Added custom proximity.
+Added heartbeat.  
+
 ### Release 1.0 (10/30/2014)
 Initial release. 
 
