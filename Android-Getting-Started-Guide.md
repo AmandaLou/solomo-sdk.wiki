@@ -1,7 +1,7 @@
 ## Overview
 
 This document describes how to setup, configure and use the Android SOLOMO Exchange SDK. 
-For more details please see the sample application that comes with the SDK. 
+For more details please see the sample application that comes with the SDK. e
 
 ## Change log
 
@@ -15,7 +15,7 @@ Initial release.
 
 ## Setup
 
-The preferred way of using the SDK is integrating it as an Android Library into an Android Studio project that uses Gradle. Please contact us for instructions and JAR files needed if you are still using Eclipse.   
+The preferred way of using the SDK is integrating it as an Android Library into an Android Studio project that uses Gradle.   
 
 Add the solomo-exchange-sdk-1.1.aar and android-ibeacon-library-1.1.aar files (Android Library Projects) to your Android project.
 
