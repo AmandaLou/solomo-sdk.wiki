@@ -179,7 +179,7 @@ Used to access the SOLOMO Web Api
 
 
 #Identity Client
-Used to control register user, claim devices, manage permissions
+Used to register user, claim devices, manage permissions
 
 ## Methods
 * Register User 
