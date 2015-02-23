@@ -22,7 +22,7 @@ SOLOMO SDK
  * [[Map|Home#micello-maps]]
 
 ## IdentityClient
- * [[Something|Home#application]]
+ * [[Methods|Home#identityMethods]]
  * [[Else|Home#locations]]
 
 
@@ -166,7 +166,7 @@ Used to access the SOLOMO Web Api
 * contentDelivered
  * Content content 
  * Guid locationId
-* contentViewed
+* contentViewed/
  * Content content 
  * Guid locationId
 
@@ -182,8 +182,21 @@ Used to access the SOLOMO Web Api
 Used to control register user, claim devices, manage permissions
 
 ## Methods
-*
-* 
+* Register User 
+ * Called when the app is first installed, anonymous, doesn't pass profile information 
+ * overload with `(NSString* externalProfileType, NSString* externalProfileId)`
+ * returns `NSUUID *UserId`
+* Update User
+ * Call if anonymous user decides to log in
+ * `(NSUUID* solomoUserId NSString* externalProfileType, NSString* externalProfileId)`
+* Claim Device
+ * Called to register a device to a user
+ * use internal solomoUserId and deviceId so sdk clients can't register devices to whoever they want
+* ClaimedDevice Ping
+ * done internally in the sdk
+ * call daily to update identity that owner still owns device
+* Permission Org
+* Revoke Permissioned Org 
    
 ## Auth0 **?better name?** - Not in API, just example in sample app
 * Authorize (opens widget, closes with auth0 id)
