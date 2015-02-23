@@ -21,6 +21,11 @@ SOLOMO SDK
  * [[Auth0|Home#auth0]]
  * [[Map|Home#micello-maps]]
 
+## IdentityClient
+ * [[Something|Home#application]]
+ * [[Else|Home#locations]]
+
+
 ## Background requests
  * Rogue Scanning
  * Health Scanning
@@ -171,6 +176,14 @@ Used to access the SOLOMO Web Api
  * Guid applicationId
  * String deviceId
  * String userId
+
+
+#Identity Client
+Used to control register user, claim devices, manage permissions
+
+## Methods
+*
+* 
    
 ## Auth0 **?better name?** - Not in API, just example in sample app
 * Authorize (opens widget, closes with auth0 id)
