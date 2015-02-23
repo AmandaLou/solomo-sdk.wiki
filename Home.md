@@ -193,10 +193,13 @@ Used to control register user, claim devices, manage permissions
  * Called to register a device to a user
  * use internal solomoUserId and deviceId so sdk clients can't register devices to whoever they want
 * ClaimedDevice Ping
- * done internally in the sdk
+ * done internally in the sdk?
  * call daily to update identity that owner still owns device
 * Permission Org
+ * Call to permission solomoUserId to organization 
+ * popup only shown once, call permission for org that owns app and any orgs that own app locations
 * Revoke Permissioned Org 
+ * Call to revoke org permissions
    
 ## Auth0 **?better name?** - Not in API, just example in sample app
 * Authorize (opens widget, closes with auth0 id)
