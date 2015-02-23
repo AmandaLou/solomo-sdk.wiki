@@ -22,8 +22,8 @@ SOLOMO SDK
  * [[Map|Home#micello-maps]]
 
 ## IdentityClient
- * [[Methods|Home#identityMethods]]
- * [[Else|Home#locations]]
+ * [[Methods|Home#identity-client]]
+
 
 
 ## Background requests
