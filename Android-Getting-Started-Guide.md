@@ -5,6 +5,10 @@ For more details please see the sample application that comes with the SDK.
 
 ## Change log
 
+### Release 1.2 (03/10/2015)
+Added: ExchangeSdk class for central sdk initialization
+Added: SOLOMO Identity support for claiming devices, authentication, and user permission
+
 ### Release 1.1 (01/28/2015)
 Added support for custom BLE Proximity ranges.  
 Added heartbeat.  
@@ -45,7 +49,11 @@ sdkContext.setSendClosestRegionProximityUpdate(true);
 sdkContext.setSendRangedBeaconsProximityUpdates(false);
 ```
 
-
+##ExchangeSdk
+Initialize the sdk with your sdkContext. This sets the various clients to use your app-specific values. This should be done in Application onCreate().
+```
+ ExchangeSdk.Initialize(sdkContext, getApplicationContext());
+```
 
 ## ExchangeClient
 
@@ -54,10 +62,10 @@ Each method has a synchronous and an asynchronous implementation. For the latter
 
 ### Create ExchangeClient
 
-First, create a new instance by passing in the SDKContext: 
+First, retrieve the instance by passing in the application context: 
 
 ```
-IExchangeClient exchangeClient = new ExchangeClient(sdkContext);
+IExchangeClient exchangeClient = ExchangeClient.getInstance(getApplicationContext());
 ``` 
   
 ### Use ExchangeClient to retrieve data synchronously 
