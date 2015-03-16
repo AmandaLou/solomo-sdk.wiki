@@ -1,4 +1,7 @@
 # Change log
+### Release 1.2 (03/10/2015)
+Added: SLMIdentityClient class for use with SOLOMO Identity 
+Added: SOLOMO Identity support for claiming devices, authentication, and user permission
 
 ### Release 1.0 (09/19/2014)
 Initial release. 
@@ -23,6 +26,13 @@ Required background modes:
 In iOS 8 and above you need:  
 NSLocationAlwaysUsageDescription   
 NSLocationWhenInUseUsageDescription   
+
+## Using SLMIdentityClient
+To initialize your app with SOLOMO Identity, you need to initialize the SLMIdentityClient. It is recommended to do this in the AppDelegate startup.
+```
+//Initialize identity Sdk
+    [SLMIdentityClient setupWithClientId:clientId andClientSecret:clientSecret andApplicationId:appId];
+```
 
 ## Using ExchangeClient
 
